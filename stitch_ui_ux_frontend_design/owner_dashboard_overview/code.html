@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mithila Designers — Owner Dashboard Overview</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-lowest": "#ffffff",
+            "cream-surface": "#FFFEFB",
+            "on-error": "#ffffff",
+            "tertiary-fixed-dim": "#dec48c",
+            "secondary-fixed-dim": "#ffb77b",
+            "on-secondary-container": "#703c00",
+            "on-primary-fixed": "#281808",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#5a481c",
+            "light-sand": "#E5D9C8",
+            "on-tertiary-fixed": "#251a00",
+            "secondary": "#8f4e00",
+            "on-error-container": "#93000a",
+            "surface-variant": "#e5e2dc",
+            "on-primary-fixed-variant": "#57432f",
+            "surface": "#fcf9f3",
+            "surface-container-highest": "#e5e2dc",
+            "inverse-on-surface": "#f3f0ea",
+            "on-tertiary-fixed-variant": "#564419",
+            "on-tertiary-container": "#d1b781",
+            "on-surface": "#1c1c18",
+            "on-background": "#1c1c18",
+            "on-tertiary": "#ffffff",
+            "surface-container": "#f0eee8",
+            "surface-tint": "#715a45",
+            "tertiary-fixed": "#fbe0a6",
+            "tertiary": "#413207",
+            "on-secondary-fixed": "#2e1500",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#4e453e",
+            "secondary-fixed": "#ffdcc2",
+            "error": "#ba1a1a",
+            "soft-beige": "#EFE6D8",
+            "surface-dim": "#dcdad4",
+            "primary": "#42301d",
+            "on-primary": "#ffffff",
+            "surface-bright": "#fcf9f3",
+            "surface-container-low": "#f6f3ed",
+            "warm-grey": "#81766B",
+            "inverse-surface": "#31312d",
+            "on-secondary-fixed-variant": "#6d3a00",
+            "on-primary-container": "#d2b59b",
+            "primary-fixed": "#fcddc2",
+            "outline": "#80756c",
+            "inverse-primary": "#dfc1a7",
+            "primary-container": "#5b4632",
+            "surface-container-high": "#ebe8e2",
+            "outline-variant": "#d2c4ba",
+            "background": "#fcf9f3",
+            "deep-brown": "#33271F",
+            "secondary-container": "#fda554",
+            "primary-fixed-dim": "#dfc1a7"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["EB Garamond"],
+            "display-lg-mobile": ["EB Garamond"],
+            "display-lg": ["EB Garamond"],
+            "headline-sm": ["EB Garamond"],
+            "title-md": ["Inter"],
+            "label-sm": ["Inter"],
+            "headline-md": ["EB Garamond"],
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "caption": ["Inter"],
+            "label-lg": ["Inter"],
+            "headline-lg": ["EB Garamond"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "caption": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-deep-brown font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-deep-brown">
+<!-- Mobile Sidebar Backdrop -->
+<div class="fixed inset-0 bg-deep-brown/30 backdrop-blur-xs z-30 hidden lg:hidden" id="sidebar-backdrop" onclick="toggleSidebar()"></div>
+<!-- Fixed Left SideNavBar -->
+<aside class="bg-cream-surface dark:bg-inverse-surface fixed left-0 top-0 h-screen w-64 z-40 border-r border-light-sand dark:border-outline-variant transform -translate-x-full lg:translate-x-0 transition-transform duration-200 ease-out" id="dashboard-sidebar">
+<div class="flex flex-col justify-between h-full py-6 px-4">
+<div class="space-y-6">
+<!-- Brand Header -->
+<div class="flex items-center justify-between px-2">
+<div class="flex items-center gap-3">
+<img alt="Mithila Designers Owner Avatar" class="w-10 h-10 rounded-full object-cover border border-light-sand shrink-0" data-alt="A warm, refined portrait of a South Indian boutique owner and master tailor in a sunlit studio, wearing a cream handloom silk kurta with subtle gold zari border. The background features soft warm ivory walls, wooden shelves with folded silk fabrics, and gentle natural daylight, matching a warm-neutral editorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi2wlS5kSZqBSq3J1V71bYI8mAcPsE50Ad5eEjLNA83q_ZmkptH_qkgzQFx8hnWQ86fbylChZFQsYx9FoqiQeXjk3Tw3Wlww9V4r_dv8AG76qeATDDACgc_5MPHU0URki6ioZwd9_gr2-nI14tuxZttRn_ng529ersTsNiNhOvb98nD-sN7ojafIK_GIwOygTfpjfPrVfYk0xT922oXaA7qbykyJuMhA4ghrYJZpuA"/>
+<div>
+<h1 class="font-headline-sm text-headline-sm text-deep-brown dark:text-inverse-on-surface leading-tight">Mithila Designers</h1>
+<p class="font-caption text-caption text-warm-grey">Owner Dashboard</p>
+</div>
+</div>
+<button aria-label="Close navigation" class="lg:hidden text-on-surface-variant hover:text-deep-brown p-1 rounded" onclick="toggleSidebar()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Navigation Tabs (10 items) -->
+<nav aria-label="Dashboard Navigation" class="space-y-1">
+<a class="flex items-center gap-3 py-2.5 pr-3 font-label-lg text-label-lg text-primary dark:text-inverse-primary font-semibold border-l-2 border-primary dark:border-inverse-primary pl-3 bg-soft-beige/60 rounded-r transition-colors duration-150" href="#overview">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span>Overview</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#customers">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span>Customers</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#search">
+<span class="material-symbols-outlined text-[20px]">search</span>
+<span>Search</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#orders">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span>Orders</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#measurements">
+<span class="material-symbols-outlined text-[20px]">straighten</span>
+<span>Measurements</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#payments">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+<span>Payments</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#refunds">
+<span class="material-symbols-outlined text-[20px]">currency_exchange</span>
+<span>Refunds</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#history">
+<span class="material-symbols-outlined text-[20px]">history</span>
+<span>History</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#backups">
+<span class="material-symbols-outlined text-[20px]">backup</span>
+<span>Backups</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#settings">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+</div>
+<!-- Sidebar Footer Note -->
+<div class="px-3 pt-4 border-t border-light-sand">
+<p class="font-caption text-caption text-warm-grey">Studio Edition • v2.4</p>
+<p class="font-caption text-caption text-warm-grey">Prototype Sample Data</p>
+</div>
+</div>
+</aside>
+<!-- Main Workspace Wrapper -->
+<div class="lg:pl-64 min-h-screen flex flex-col">
+<!-- TopNavBar (dashboard_header) -->
+<header class="bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-md docked full-width top-0 sticky z-30 border-b border-light-sand dark:border-outline-variant">
+<div class="flex justify-between items-center w-full px-6 py-3 gap-4">
+<!-- Left: Mobile Menu Trigger + Global Search -->
+<div class="flex items-center gap-4 flex-1 max-w-xl">
+<button aria-label="Open navigation" class="lg:hidden p-2 rounded border border-light-sand bg-cream-surface text-deep-brown hover:bg-soft-beige transition-colors" onclick="toggleSidebar()" type="button">
+<span class="material-symbols-outlined text-[20px]">menu</span>
+</button>
+<div class="relative flex-1">
+<span class="material-symbols-outlined text-[18px] text-warm-grey absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+<input class="w-full pl-9 pr-4 py-2 bg-cream-surface border border-light-sand rounded-lg font-body-md text-body-md text-deep-brown placeholder:text-warm-grey focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="global-search" placeholder="Search customers, order IDs, or garments..." type="search"/>
+</div>
+</div>
+<!-- Right: Workspace Label, Owner Profile & Logout -->
+<div class="flex items-center gap-4">
+<span class="hidden md:inline-block font-title-md text-title-md text-deep-brown dark:text-inverse-on-surface">Owner Workspace</span>
+<div class="h-5 w-px bg-light-sand hidden md:block"></div>
+<div class="flex items-center gap-2.5">
+<img alt="Owner Profile Avatar" class="w-8 h-8 rounded-full object-cover border border-light-sand" data-alt="Close-up editorial headshot of a South Indian boutique owner in a warm ivory and mocha brown studio, wearing a subtle gold-embroidered silk collar, soft natural window lighting, calm and professional expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcdsk9VKeOsO3WaIFVCfXXY1X4IKE-paSJI3kCs0siAO7NVmvZkNZFTtdub-QdbaEbFmNI_Z9y92lSb3VZMdeLlI6c7CgJEUd6E1tmHO-FQCHJvi4GtkrNACm_s-9AoPS_KNcsVzZtEWW8OYg67iBxPMbEnQVLcwheRiFAX_q2uWkBLNy4hWIsS1Ok1i0xnr5u1ZhV6eAYUUd0CW13YrJLR8sVfqI9SM_nKRtj9eOO"/>
+<div class="hidden sm:block text-left">
+<p class="font-label-sm text-label-sm text-deep-brown leading-none">Lakshmi Rao</p>
+<p class="font-caption text-caption text-warm-grey mt-0.5">Proprietor</p>
+</div>
+</div>
+<button aria-label="Logout" class="p-2 text-on-surface-variant hover:bg-soft-beige hover:text-deep-brown rounded-lg transition-colors duration-150 flex items-center gap-1.5" onclick="showToast('Signed out of Owner Workspace (demo)')" title="Logout" type="button">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Dashboard Content -->
+<main class="flex-1 p-6 space-y-6 max-w-7xl w-full mx-auto">
+<!-- Page Header & Prototype Notice -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+<div>
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Studio Operations</p>
+<h2 class="font-headline-md text-headline-md text-deep-brown mt-0.5">Dashboard Overview</h2>
+</div>
+<div class="inline-flex items-center gap-2 px-3 py-1.5 bg-soft-beige border border-light-sand rounded-lg">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-deep-brown">Sample / Prototype Data</span>
+</div>
+</div>
+<!-- Quick Actions Bar -->
+<section aria-label="Quick Actions" class="bg-cream-surface border border-light-sand rounded-xl p-4">
+<div class="flex flex-wrap items-center justify-between gap-3">
+<span class="font-label-sm text-label-sm text-warm-grey">Quick Actions</span>
+<div class="flex flex-wrap items-center gap-2.5">
+<button class="inline-flex items-center gap-2 px-4 py-2 bg-primary-container text-cream-surface rounded-lg font-label-lg text-label-lg hover:bg-primary transition-colors active:scale-[0.98]" onclick="showToast('Opening New Customer form...')" type="button">
+<span class="material-symbols-outlined text-[18px]">person_add</span>
+<span>+ Add Customer</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2 bg-primary-container text-cream-surface rounded-lg font-label-lg text-label-lg hover:bg-primary transition-colors active:scale-[0.98]" onclick="showToast('Opening Create Order workspace...')" type="button">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>+ Create Order</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2 bg-cream-surface border border-light-sand text-deep-brown rounded-lg font-label-lg text-label-lg hover:bg-soft-beige transition-colors active:scale-[0.98]" onclick="document.getElementById('global-search').focus()" type="button">
+<span class="material-symbols-outlined text-[18px]">search</span>
+<span>Search Customer</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2 bg-cream-surface border border-light-sand text-deep-brown rounded-lg font-label-lg text-label-lg hover:bg-soft-beige transition-colors active:scale-[0.98]" onclick="showToast('Opening Record Payment modal...')" type="button">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+<span>Record Payment</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 6 KPI Summary Cards -->
+<section aria-label="Key Performance Indicators" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
+<!-- KPI 1: Total Customers -->
+<div class="bg-cream-surface border border-light-sand rounded-xl p-4 flex items-start justify-between hover:border-primary/40 transition-colors">
+<div>
+<p class="font-label-sm text-label-sm text-warm-grey">Total Customers</p>
+<p class="font-headline-md text-headline-md text-deep-brown tabular-nums mt-1">418</p>
+<p class="font-caption text-caption text-secondary mt-1.5">+14 new this month (sample)</p>
+</div>
+<div class="p-2.5 bg-soft-beige rounded-lg text-primary">
+<span class="material-symbols-outlined text-[22px]">group</span>
+</div>
+</div>
+<!-- KPI 2: Active Orders -->
+<div class="bg-cream-surface border border-light-sand rounded-xl p-4 flex items-start justify-between hover:border-primary/40 transition-colors">
+<div>
+<p class="font-label-sm text-label-sm text-warm-grey">Active Orders</p>
+<p class="font-headline-md text-headline-md text-deep-brown tabular-nums mt-1">36</p>
+<p class="font-caption text-caption text-warm-grey mt-1.5">12 bridal • 24 bespoke</p>
+</div>
+<div class="p-2.5 bg-soft-beige rounded-lg text-primary">
+<span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+</div>
+</div>
+<!-- KPI 3: Upcoming Deliveries -->
+<div class="bg-cream-surface border border-light-sand rounded-xl p-4 flex items-start justify-between hover:border-primary/40 transition-colors">
+<div>
+<p class="font-label-sm text-label-sm text-warm-grey">Upcoming Deliveries</p>
+<p class="font-headline-md text-headline-md text-deep-brown tabular-nums mt-1">9</p>
+<p class="font-caption text-caption text-secondary mt-1.5">Due within next 7 days</p>
+</div>
+<div class="p-2.5 bg-tertiary-fixed rounded-lg text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[22px]">local_shipping</span>
+</div>
+</div>
+<!-- KPI 4: Completed Orders -->
+<div class="bg-cream-surface border border-light-sand rounded-xl p-4 flex items-start justify-between hover:border-primary/40 transition-colors">
+<div>
+<p class="font-label-sm text-label-sm text-warm-grey">Completed Orders</p>
+<p class="font-headline-md text-headline-md text-deep-brown tabular-nums mt-1">1,284</p>
+<p class="font-caption text-caption text-warm-grey mt-1.5">98.4% on-time delivery</p>
+</div>
+<div class="p-2.5 bg-soft-beige rounded-lg text-primary">
+<span class="material-symbols-outlined text-[22px]">check_circle</span>
+</div>
+</div>
+<!-- KPI 5: Outstanding Balances -->
+<div class="bg-cream-surface border border-light-sand rounded-xl p-4 flex items-start justify-between hover:border-primary/40 transition-colors">
+<div>
+<p class="font-label-sm text-label-sm text-warm-grey">Outstanding Balances</p>
+<p class="font-headline-md text-headline-md text-deep-brown tabular-nums mt-1">₹84,500</p>
+<p class="font-caption text-caption text-error mt-1.5">Across 18 pending invoices</p>
+</div>
+<div class="p-2.5 bg-error-container/60 rounded-lg text-error">
+<span class="material-symbols-outlined text-[22px]">account_balance_wallet</span>
+</div>
+</div>
+<!-- KPI 6: Payments Received (with date range) -->
+<div class="bg-cream-surface border border-light-sand rounded-xl p-4 flex items-start justify-between hover:border-primary/40 transition-colors">
+<div>
+<p class="font-label-sm text-label-sm text-warm-grey">Payments Received</p>
+<p class="font-headline-md text-headline-md text-deep-brown tabular-nums mt-1">₹2,46,800</p>
+<p class="font-caption text-caption text-warm-grey mt-1.5">Oct 1 – Oct 31, 2025</p>
+</div>
+<div class="p-2.5 bg-soft-beige rounded-lg text-primary">
+<span class="material-symbols-outlined text-[22px]">payments</span>
+</div>
+</div>
+</section>
+<!-- Two-Column Main Area -->
+<section class="grid grid-cols-1 xl:grid-cols-3 gap-6 items-start">
+<!-- Left/Main Column (2/3 width): Recent Orders Table -->
+<div class="xl:col-span-2 bg-cream-surface border border-light-sand rounded-xl overflow-hidden">
+<div class="px-5 py-4 border-b border-light-sand flex items-center justify-between">
+<div>
+<h3 class="font-title-md text-title-md text-deep-brown">Recent Orders</h3>
+<p class="font-caption text-caption text-warm-grey">Latest bespoke &amp; bridal tailoring commissions</p>
+</div>
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#orders">View All Orders →</a>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-light-sand">
+<th class="py-3 px-4 font-label-sm text-label-sm text-warm-grey">Order ID</th>
+<th class="py-3 px-4 font-label-sm text-label-sm text-warm-grey">Customer</th>
+<th class="py-3 px-4 font-label-sm text-label-sm text-warm-grey">Garment</th>
+<th class="py-3 px-4 font-label-sm text-label-sm text-warm-grey">Delivery Date</th>
+<th class="py-3 px-4 font-label-sm text-label-sm text-warm-grey">Status</th>
+<th class="py-3 px-4 font-label-sm text-label-sm text-warm-grey text-right">Balance</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-light-sand">
+<tr class="hover:bg-soft-beige/50 transition-colors">
+<td class="py-3.5 px-4 font-label-lg text-label-lg text-deep-brown tabular-nums">#MD-1048</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-deep-brown">Ananya Krishnan</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-on-surface-variant">Bridal Maggam Blouse</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-on-surface-variant tabular-nums">Nov 02, 2025</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">In Embroidery</span>
+</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-deep-brown tabular-nums text-right">₹6,500</td>
+</tr>
+<tr class="hover:bg-soft-beige/50 transition-colors">
+<td class="py-3.5 px-4 font-label-lg text-label-lg text-deep-brown tabular-nums">#MD-1047</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-deep-brown">Meenakshi Sundaram</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-on-surface-variant">Kanjeevaram Saree Fall &amp; Pico</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-on-surface-variant tabular-nums">Oct 29, 2025</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded bg-secondary-container text-on-secondary-fixed font-label-sm text-label-sm">Ready for Trial</span>
+</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-deep-brown tabular-nums text-right">₹1,200</td>
+</tr>
+<tr class="hover:bg-soft-beige/50 transition-colors">
+<td class="py-3.5 px-4 font-label-lg text-label-lg text-deep-brown tabular-nums">#MD-1046</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-deep-brown">Divya Raghavan</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-on-surface-variant">Pattu Pavadai (Kids)</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-on-surface-variant tabular-nums">Oct 30, 2025</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded bg-soft-beige text-deep-brown font-label-sm text-label-sm">Stitching</span>
+</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-deep-brown tabular-nums text-right">₹3,400</td>
+</tr>
+<tr class="hover:bg-soft-beige/50 transition-colors">
+<td class="py-3.5 px-4 font-label-lg text-label-lg text-deep-brown tabular-nums">#MD-1045</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-deep-brown">Kavitha Narayanan</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-on-surface-variant">Zari Anarkali Suit</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-on-surface-variant tabular-nums">Oct 27, 2025</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded bg-surface-container-highest text-deep-brown font-label-sm text-label-sm">Delivered</span>
+</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-warm-grey tabular-nums text-right">₹0</td>
+</tr>
+<tr class="hover:bg-soft-beige/50 transition-colors">
+<td class="py-3.5 px-4 font-label-lg text-label-lg text-deep-brown tabular-nums">#MD-1044</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-deep-brown">Priya Venkatesh</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-on-surface-variant">Silk Lehenga &amp; Dupatta</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-on-surface-variant tabular-nums">Nov 05, 2025</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">Cutting</span>
+</td>
+<td class="py-3.5 px-4 font-body-md text-body-md text-deep-brown tabular-nums text-right">₹12,000</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Right Column (1/3 width): Upcoming Deliveries List -->
+<div class="bg-cream-surface border border-light-sand rounded-xl overflow-hidden">
+<div class="px-5 py-4 border-b border-light-sand flex items-center justify-between">
+<div>
+<h3 class="font-title-md text-title-md text-deep-brown">Upcoming Deliveries</h3>
+<p class="font-caption text-caption text-warm-grey">Next 7 days schedule</p>
+</div>
+<span class="px-2 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed rounded font-label-sm text-label-sm tabular-nums">4 Due</span>
+</div>
+<ul class="divide-y divide-light-sand">
+<li class="p-4 hover:bg-soft-beige/40 transition-colors">
+<div class="flex items-start justify-between gap-3">
+<div>
+<p class="font-label-lg text-label-lg text-deep-brown">Meenakshi Sundaram</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Kanjeevaram Saree Fall &amp; Pico</p>
+<p class="font-caption text-caption text-warm-grey mt-1 tabular-nums">#MD-1047 • Balance: ₹1,200</p>
+</div>
+<span class="shrink-0 px-2.5 py-1 bg-secondary-container text-on-secondary-fixed rounded font-label-sm text-label-sm tabular-nums">Oct 29</span>
+</div>
+</li>
+<li class="p-4 hover:bg-soft-beige/40 transition-colors">
+<div class="flex items-start justify-between gap-3">
+<div>
+<p class="font-label-lg text-label-lg text-deep-brown">Divya Raghavan</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Pattu Pavadai (Kids)</p>
+<p class="font-caption text-caption text-warm-grey mt-1 tabular-nums">#MD-1046 • Balance: ₹3,400</p>
+</div>
+<span class="shrink-0 px-2.5 py-1 bg-soft-beige text-deep-brown rounded font-label-sm text-label-sm tabular-nums">Oct 30</span>
+</div>
+</li>
+<li class="p-4 hover:bg-soft-beige/40 transition-colors">
+<div class="flex items-start justify-between gap-3">
+<div>
+<p class="font-label-lg text-label-lg text-deep-brown">Shruti Balaji</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Aari Work Bridal Blouse</p>
+<p class="font-caption text-caption text-warm-grey mt-1 tabular-nums">#MD-1042 • Balance: ₹4,800</p>
+</div>
+<span class="shrink-0 px-2.5 py-1 bg-soft-beige text-deep-brown rounded font-label-sm text-label-sm tabular-nums">Nov 01</span>
+</div>
+</li>
+<li class="p-4 hover:bg-soft-beige/40 transition-colors">
+<div class="flex items-start justify-between gap-3">
+<div>
+<p class="font-label-lg text-label-lg text-deep-brown">Ananya Krishnan</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Bridal Maggam Blouse</p>
+<p class="font-caption text-caption text-warm-grey mt-1 tabular-nums">#MD-1048 • Balance: ₹6,500</p>
+</div>
+<span class="shrink-0 px-2.5 py-1 bg-soft-beige text-deep-brown rounded font-label-sm text-label-sm tabular-nums">Nov 02</span>
+</div>
+</li>
+</ul>
+</div>
+</section>
+</main>
+</div>
+<!-- Subtle Interactive Toast -->
+<div class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 bg-deep-brown text-cream-surface rounded-lg shadow-md border border-primary-container font-body-md text-body-md" id="toast">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed">info</span>
+<span id="toast-message">Action triggered</span>
+</div>
+<script>
+    function toggleSidebar() {
+      const sidebar = document.getElementById('dashboard-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      sidebar.classList.toggle('-translate-x-full');
+      backdrop.classList.toggle('hidden');
+    }
+
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msg = document.getElementById('toast-message');
+      msg.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+  </script>
+</body></html>

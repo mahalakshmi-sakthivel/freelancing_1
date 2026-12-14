@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mithila Designers — Customer Measurements</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-lowest": "#ffffff",
+            "cream-surface": "#FFFEFB",
+            "on-error": "#ffffff",
+            "tertiary-fixed-dim": "#dec48c",
+            "secondary-fixed-dim": "#ffb77b",
+            "on-secondary-container": "#703c00",
+            "on-primary-fixed": "#281808",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#5a481c",
+            "light-sand": "#E5D9C8",
+            "on-tertiary-fixed": "#251a00",
+            "secondary": "#8f4e00",
+            "on-error-container": "#93000a",
+            "surface-variant": "#e5e2dc",
+            "on-primary-fixed-variant": "#57432f",
+            "surface": "#fcf9f3",
+            "surface-container-highest": "#e5e2dc",
+            "inverse-on-surface": "#f3f0ea",
+            "on-tertiary-fixed-variant": "#564419",
+            "on-tertiary-container": "#d1b781",
+            "on-surface": "#1c1c18",
+            "on-background": "#1c1c18",
+            "on-tertiary": "#ffffff",
+            "surface-container": "#f0eee8",
+            "surface-tint": "#715a45",
+            "tertiary-fixed": "#fbe0a6",
+            "tertiary": "#413207",
+            "on-secondary-fixed": "#2e1500",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#4e453e",
+            "secondary-fixed": "#ffdcc2",
+            "error": "#ba1a1a",
+            "soft-beige": "#EFE6D8",
+            "surface-dim": "#dcdad4",
+            "primary": "#42301d",
+            "on-primary": "#ffffff",
+            "surface-bright": "#fcf9f3",
+            "surface-container-low": "#f6f3ed",
+            "warm-grey": "#81766B",
+            "inverse-surface": "#31312d",
+            "on-secondary-fixed-variant": "#6d3a00",
+            "on-primary-container": "#d2b59b",
+            "primary-fixed": "#fcddc2",
+            "outline": "#80756c",
+            "inverse-primary": "#dfc1a7",
+            "primary-container": "#5b4632",
+            "surface-container-high": "#ebe8e2",
+            "outline-variant": "#d2c4ba",
+            "background": "#fcf9f3",
+            "deep-brown": "#33271F",
+            "secondary-container": "#fda554",
+            "primary-fixed-dim": "#dfc1a7"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["EB Garamond"],
+            "display-lg-mobile": ["EB Garamond"],
+            "display-lg": ["EB Garamond"],
+            "headline-sm": ["EB Garamond"],
+            "title-md": ["Inter"],
+            "label-sm": ["Inter"],
+            "headline-md": ["EB Garamond"],
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "caption": ["Inter"],
+            "label-lg": ["Inter"],
+            "headline-lg": ["EB Garamond"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "caption": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- SideNavBar (Fixed Left) -->
+<aside class="bg-cream-surface dark:bg-inverse-surface fixed left-0 top-0 h-screen w-64 z-40 border-r border-light-sand dark:border-outline-variant hidden lg:block">
+<div class="flex flex-col justify-between h-full py-6 px-4">
+<div>
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2 mb-8">
+<img class="w-10 h-10 rounded-full object-cover border border-light-sand shrink-0" data-alt="A refined, warm editorial portrait of a South Indian boutique owner in a cream silk saree with subtle gold zari border, set against a soft ivory studio backdrop with natural daylight, reflecting the Mithila Designers warm neutral palette and quiet luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv9Gq8ZSI0a7j0AqAy2yVMlAu_5e9M2z5_sTQumXk25a226qOLxfOR-btHUYbS1l9gMvGRe7XgIFgUamEdhivurZ0whrIAYwRHplNDi6ds9RxI3gxz-FJs-VuEmdvty6nyzNxodkDPBrAm5nJBxxuSH4ynCTGRhRaXn8EbFmQrmANq5TQZc5utyHCN5qjLVF0bMsm2DwZHOwHq4lPshErATNzMNlXjd60c5rzw9tuV"/>
+<div class="min-w-0">
+<div class="font-headline-sm text-headline-sm text-deep-brown dark:text-inverse-on-surface truncate">Mithila Designers</div>
+<div class="font-caption text-caption text-warm-grey truncate">Owner Dashboard</div>
+</div>
+</div>
+<!-- Navigation Links (10 tabs) -->
+<nav aria-label="Sidebar Navigation" class="space-y-1">
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#overview">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span>Overview</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#customers">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span>Customers</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#search">
+<span class="material-symbols-outlined text-[20px]">search</span>
+<span>Search</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#orders">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span>Orders</span>
+</a>
+<!-- Active Tab: Measurements -->
+<a aria-current="page" class="flex items-center gap-3 py-2.5 text-primary dark:text-inverse-primary font-semibold border-l-2 border-primary dark:border-inverse-primary pl-3 bg-soft-beige/50 rounded-r transition-colors duration-150 font-label-lg text-label-lg" href="#measurements">
+<span class="material-symbols-outlined text-[20px]">straighten</span>
+<span>Measurements</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#payments">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+<span>Payments</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#refunds">
+<span class="material-symbols-outlined text-[20px]">currency_exchange</span>
+<span>Refunds</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#history">
+<span class="material-symbols-outlined text-[20px]">history</span>
+<span>History</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#backups">
+<span class="material-symbols-outlined text-[20px]">backup</span>
+<span>Backups</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#settings">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+</div>
+<!-- Bottom Studio Status -->
+<div class="px-3 py-3 bg-surface-container-low border border-light-sand rounded-lg">
+<div class="font-label-sm text-label-sm text-deep-brown">Atelier Sync Active</div>
+<div class="font-caption text-caption text-warm-grey mt-0.5">All measurement logs versioned</div>
+</div>
+</div>
+</aside>
+<!-- Main Workspace Wrapper -->
+<div class="lg:pl-64 min-h-screen flex flex-col">
+<!-- TopNavBar (Dashboard Header) -->
+<header class="bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-md docked full-width top-0 sticky z-30 border-b border-light-sand dark:border-outline-variant">
+<div class="flex justify-between items-center w-full px-6 py-3">
+<!-- Left: Product Name & Search Bar -->
+<div class="flex items-center gap-6 flex-1">
+<div class="font-title-md text-title-md text-deep-brown dark:text-inverse-on-surface font-bold tracking-tight whitespace-nowrap">
+            Owner Workspace
+          </div>
+<div class="relative max-w-md w-full hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-warm-grey text-[18px]">search</span>
+<input class="w-full pl-9 pr-4 py-1.5 bg-cream-surface border border-light-sand rounded-lg font-body-md text-body-md text-deep-brown placeholder:text-warm-grey focus:outline-none focus:border-primary-container transition-colors" placeholder="Search customer, Order ID (e.g., MD-2025-0418)..." type="text"/>
+</div>
+</div>
+<!-- Right: Profile & Logout -->
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full object-cover border border-light-sand" data-alt="A clean, warm editorial headshot of the Mithila Designers boutique owner in soft natural lighting against a warm ivory and sand background, conveying professionalism and bespoke craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtJWD4JhIDdgjNa11a0vS25Y6Kk3A9Gpmei87rpGM1E1Fvbws8Nu97vdEuSriA1yFGeZuC0lc5Pr0YL30uuCLuToemsTLBoUuJkDuKjbLaCw17ubpL2Fzjssv05ra2Ty7FBelmVLUQMrZfQFJPVJThnWKFdpqhqD_fPXvdakEaFJOQoUmT6bkOp7O8O28S9ipnVu1D-UHnQeAiLNAQcuvFfI2rqeCW8y3FMtsD7F_c"/>
+<button class="p-2 text-on-surface-variant hover:bg-soft-beige hover:text-deep-brown rounded transition-colors duration-150 active:scale-95" title="Logout" type="button">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 max-w-7xl w-full mx-auto px-6 py-8">
+<!-- Page Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-light-sand mb-8">
+<div>
+<div class="flex items-center gap-2 text-warm-grey font-label-sm text-label-sm mb-1">
+<span>Customers</span>
+<span>/</span>
+<span>Ananya Krishnan</span>
+<span>/</span>
+<span class="text-primary font-medium">Measurements</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-deep-brown">
+            Customer Measurements — Historical &amp; Order-Linked
+          </h1>
+</div>
+<!-- Unit Indicator -->
+<div class="flex items-center gap-2 bg-tertiary-fixed/60 border border-light-sand px-3 py-1.5 rounded-lg self-start sm:self-auto">
+<span class="material-symbols-outlined text-[18px] text-primary">straighten</span>
+<span class="font-label-sm text-label-sm text-deep-brown">Unit Indicator:</span>
+<span class="font-label-lg text-label-lg font-semibold text-primary">Inches</span>
+</div>
+</div>
+<!-- Two-Column Layout -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-8 items-start">
+<!-- Left Column: Garment-specific Measurement Entry Form -->
+<section class="xl:col-span-7 bg-cream-surface border border-light-sand rounded-xl p-6">
+<div class="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-light-sand mb-6">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-deep-brown">New Measurement Version</h2>
+<p class="font-body-md text-body-md text-warm-grey mt-0.5">
+                Linked to customer profile &amp; active bespoke order. Saving creates an immutable version.
+              </p>
+</div>
+<span class="px-2.5 py-1 bg-soft-beige text-deep-brown font-label-sm text-label-sm rounded-lg border border-light-sand">
+              Version v4 (Draft)
+            </span>
+</div>
+<!-- Customer & Order Link Bar -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 p-4 bg-surface-container-low border border-light-sand rounded-lg mb-6">
+<div>
+<label class="block font-label-sm text-label-sm text-warm-grey mb-1" for="customerSelect">Customer</label>
+<select class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown focus:outline-none focus:border-primary-container" id="customerSelect">
+<option selected="" value="Ananya Krishnan">Ananya Krishnan (CUST-1042)</option>
+<option value="Meera Sundaram">Meera Sundaram (CUST-1039)</option>
+<option value="Divya Raghavan">Divya Raghavan (CUST-1024)</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-warm-grey mb-1" for="orderSelect">Linked Order ID</label>
+<select class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown tabular-nums focus:outline-none focus:border-primary-container" id="orderSelect">
+<option selected="" value="MD-2025-0418">MD-2025-0418 (Active)</option>
+<option value="MD-2025-0392">MD-2025-0392 (Fitting)</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-warm-grey mb-1" for="garmentType">Garment Type</label>
+<select class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown focus:outline-none focus:border-primary-container" id="garmentType">
+<option selected="" value="Bridal Maggam Blouse">Bridal Maggam Blouse</option>
+<option value="Kanchipuram Silk Blouse">Kanchipuram Silk Blouse</option>
+<option value="Pattu Pavadai Set">Pattu Pavadai Set</option>
+</select>
+</div>
+</div>
+<!-- Measurement Fields Form -->
+<form class="space-y-6" id="measurementForm">
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1.5" for="shoulder">Shoulder (in)</label>
+<input class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown tabular-nums focus:outline-none focus:border-primary-container" id="shoulder" required="" step="0.25" type="number" value="14.5"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1.5" for="bust">Bust (in)</label>
+<input class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown tabular-nums focus:outline-none focus:border-primary-container" id="bust" required="" step="0.25" type="number" value="36.0"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1.5" for="waist">Waist (in)</label>
+<input class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown tabular-nums focus:outline-none focus:border-primary-container" id="waist" required="" step="0.25" type="number" value="30.5"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1.5" for="hip">Hip (in)</label>
+<input class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown tabular-nums focus:outline-none focus:border-primary-container" id="hip" required="" step="0.25" type="number" value="39.0"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1.5" for="blouseLength">Blouse Length (in)</label>
+<input class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown tabular-nums focus:outline-none focus:border-primary-container" id="blouseLength" required="" step="0.25" type="number" value="14.75"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1.5" for="sleeveLength">Sleeve Length (in)</label>
+<input class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown tabular-nums focus:outline-none focus:border-primary-container" id="sleeveLength" required="" step="0.25" type="number" value="10.5"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1.5" for="armhole">Armhole (in)</label>
+<input class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown tabular-nums focus:outline-none focus:border-primary-container" id="armhole" required="" step="0.25" type="number" value="16.0"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1.5" for="frontNeck">Front Neck Depth (in)</label>
+<input class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown tabular-nums focus:outline-none focus:border-primary-container" id="frontNeck" required="" step="0.25" type="number" value="7.25"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1.5" for="backNeck">Back Neck Depth (in)</label>
+<input class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown tabular-nums focus:outline-none focus:border-primary-container" id="backNeck" required="" step="0.25" type="number" value="10.0"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1.5" for="measurementNotes">Measurement Notes</label>
+<textarea class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown placeholder:text-warm-grey focus:outline-none focus:border-primary-container" id="measurementNotes" placeholder="Add tailoring allowances, posture notes, or maggam embroidery margin details..." rows="3">Princess cut with 0.5" extra margin on side seams for bridal fitting. Deep U-back with dori tie.</textarea>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-light-sand">
+<div class="font-body-md text-body-md text-secondary hidden" id="saveFeedback">
+                New measurement version saved to timeline.
+              </div>
+<button class="ml-auto inline-flex items-center gap-2 bg-primary-container hover:bg-primary text-cream-surface font-label-lg text-label-lg px-5 py-2.5 rounded-lg transition-colors duration-150 active:scale-[0.98]" type="submit">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Save New Measurement Version</span>
+</button>
+</div>
+</form>
+</section>
+<!-- Right Column: Historical Measurement Versions Timeline -->
+<section class="xl:col-span-5 bg-cream-surface border border-light-sand rounded-xl p-6">
+<div class="flex items-center justify-between pb-5 border-b border-light-sand mb-6">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-deep-brown">Historical Measurement Versions</h2>
+<p class="font-body-md text-body-md text-warm-grey mt-0.5">
+                Immutable archive — older records are never overwritten.
+              </p>
+</div>
+<span class="px-2.5 py-1 bg-surface-container-low border border-light-sand rounded-lg font-label-sm text-label-sm text-deep-brown tabular-nums" id="versionCount">
+              3 Versions
+            </span>
+</div>
+<!-- Timeline List -->
+<div class="relative space-y-5 before:absolute before:left-3 before:top-2 before:bottom-2 before:w-px before:bg-light-sand" id="timelineList">
+<!-- Version 3 (Most Recent) -->
+<div class="relative pl-9">
+<span class="absolute left-1.5 top-1.5 w-3 h-3 rounded-full bg-secondary border-2 border-cream-surface"></span>
+<div class="p-4 bg-surface-container-low border border-light-sand rounded-lg hover:border-secondary transition-colors">
+<div class="flex items-start justify-between gap-2 mb-2">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg font-semibold text-deep-brown">Version v3</span>
+<span class="px-2 py-0.5 bg-tertiary-fixed text-deep-brown font-caption text-caption rounded">Latest</span>
+</div>
+<div class="font-caption text-caption text-warm-grey mt-0.5 tabular-nums">14 Feb 2025 • Order MD-2025-0392</div>
+</div>
+<div class="flex items-center gap-1.5">
+<button class="px-2.5 py-1 bg-cream-surface border border-light-sand hover:bg-soft-beige text-deep-brown font-label-sm text-label-sm rounded transition-colors" onclick="openCompare('v3')" type="button">
+                      Compare
+                    </button>
+<button class="px-2.5 py-1 bg-cream-surface border border-light-sand hover:bg-soft-beige text-deep-brown font-label-sm text-label-sm rounded transition-colors" onclick="openView('v3')" type="button">
+                      View
+                    </button>
+</div>
+</div>
+<div class="text-body-md font-body-md text-on-surface-variant mb-2">
+                  Kanchipuram Silk Blouse
+                </div>
+<div class="grid grid-cols-3 gap-2 pt-2 border-t border-light-sand/70 font-caption text-caption text-deep-brown tabular-nums">
+<div>Bust: <span class="font-semibold">35.5"</span></div>
+<div>Waist: <span class="font-semibold">30.0"</span></div>
+<div>Length: <span class="font-semibold">14.5"</span></div>
+</div>
+</div>
+</div>
+<!-- Version 2 -->
+<div class="relative pl-9">
+<span class="absolute left-1.5 top-1.5 w-3 h-3 rounded-full bg-primary-container border-2 border-cream-surface"></span>
+<div class="p-4 bg-cream-surface border border-light-sand rounded-lg hover:border-primary-container transition-colors">
+<div class="flex items-start justify-between gap-2 mb-2">
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-deep-brown">Version v2</div>
+<div class="font-caption text-caption text-warm-grey mt-0.5 tabular-nums">18 Nov 2024 • Order MD-2024-1104</div>
+</div>
+<div class="flex items-center gap-1.5">
+<button class="px-2.5 py-1 bg-cream-surface border border-light-sand hover:bg-soft-beige text-deep-brown font-label-sm text-label-sm rounded transition-colors" onclick="openCompare('v2')" type="button">
+                      Compare
+                    </button>
+<button class="px-2.5 py-1 bg-cream-surface border border-light-sand hover:bg-soft-beige text-deep-brown font-label-sm text-label-sm rounded transition-colors" onclick="openView('v2')" type="button">
+                      View
+                    </button>
+</div>
+</div>
+<div class="text-body-md font-body-md text-on-surface-variant mb-2">
+                  Festive Zari Brocade Blouse
+                </div>
+<div class="grid grid-cols-3 gap-2 pt-2 border-t border-light-sand/70 font-caption text-caption text-deep-brown tabular-nums">
+<div>Bust: <span class="font-semibold">35.0"</span></div>
+<div>Waist: <span class="font-semibold">29.5"</span></div>
+<div>Length: <span class="font-semibold">14.5"</span></div>
+</div>
+</div>
+</div>
+<!-- Version 1 -->
+<div class="relative pl-9">
+<span class="absolute left-1.5 top-1.5 w-3 h-3 rounded-full bg-warm-grey border-2 border-cream-surface"></span>
+<div class="p-4 bg-cream-surface border border-light-sand rounded-lg hover:border-primary-container transition-colors">
+<div class="flex items-start justify-between gap-2 mb-2">
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-deep-brown">Version v1</div>
+<div class="font-caption text-caption text-warm-grey mt-0.5 tabular-nums">04 Jun 2024 • Order MD-2024-0519</div>
+</div>
+<div class="flex items-center gap-1.5">
+<button class="px-2.5 py-1 bg-cream-surface border border-light-sand hover:bg-soft-beige text-deep-brown font-label-sm text-label-sm rounded transition-colors" onclick="openCompare('v1')" type="button">
+                      Compare
+                    </button>
+<button class="px-2.5 py-1 bg-cream-surface border border-light-sand hover:bg-soft-beige text-deep-brown font-label-sm text-label-sm rounded transition-colors" onclick="openView('v1')" type="button">
+                      View
+                    </button>
+</div>
+</div>
+<div class="text-body-md font-body-md text-on-surface-variant mb-2">
+                  Handloom Silk Everyday Blouse
+                </div>
+<div class="grid grid-cols-3 gap-2 pt-2 border-t border-light-sand/70 font-caption text-caption text-deep-brown tabular-nums">
+<div>Bust: <span class="font-semibold">34.5"</span></div>
+<div>Waist: <span class="font-semibold">29.0"</span></div>
+<div>Length: <span class="font-semibold">14.0"</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+<!-- Compare / View Modal -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-deep-brown/40 backdrop-blur-xs p-4" id="detailModal">
+<div class="bg-cream-surface border border-light-sand rounded-xl max-w-lg w-full p-6">
+<div class="flex items-center justify-between pb-4 border-b border-light-sand mb-4">
+<h3 class="font-headline-sm text-headline-sm text-deep-brown" id="modalTitle">Measurement Details</h3>
+<button class="p-1 text-warm-grey hover:text-deep-brown rounded" onclick="closeModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="space-y-3 font-body-md text-body-md text-deep-brown" id="modalBody"></div>
+<div class="mt-6 flex justify-end">
+<button class="px-4 py-2 bg-primary-container text-cream-surface font-label-lg text-label-lg rounded-lg hover:bg-primary transition-colors" onclick="closeModal()" type="button">
+          Close
+        </button>
+</div>
+</div>
+</div>
+<script>
+    const versionsData = {
+      v3: {
+        label: 'Version v3',
+        date: '14 Feb 2025',
+        orderId: 'MD-2025-0392',
+        garment: 'Kanchipuram Silk Blouse',
+        shoulder: 14.5, bust: 35.5, waist: 30.0, hip: 38.5,
+        blouseLength: 14.5, sleeveLength: 10.0, armhole: 15.75, frontNeck: 7.0, backNeck: 9.5,
+        notes: 'Standard boat neck with elbow-length sleeves and zari border placement.'
+      },
+      v2: {
+        label: 'Version v2',
+        date: '18 Nov 2024',
+        orderId: 'MD-2024-1104',
+        garment: 'Festive Zari Brocade Blouse',
+        shoulder: 14.25, bust: 35.0, waist: 29.5, hip: 38.0,
+        blouseLength: 14.5, sleeveLength: 9.5, armhole: 15.5, frontNeck: 6.75, backNeck: 9.0,
+        notes: 'Added 0.25" ease at armhole for brocade lining.'
+      },
+      v1: {
+        label: 'Version v1',
+        date: '04 Jun 2024',
+        orderId: 'MD-2024-0519',
+        garment: 'Handloom Silk Everyday Blouse',
+        shoulder: 14.0, bust: 34.5, waist: 29.0, hip: 37.5,
+        blouseLength: 14.0, sleeveLength: 9.0, armhole: 15.25, frontNeck: 6.5, backNeck: 8.5,
+        notes: 'Initial baseline measurement taken at studio.'
+      }
+    };
+
+    function openView(versionKey) {
+      const v = versionsData[versionKey];
+      if (!v) return;
+      document.getElementById('modalTitle').textContent = `${v.label} — ${v.orderId}`;
+      document.getElementById('modalBody').innerHTML = `
+        <div class="text-warm-grey font-caption text-caption">${v.date} • ${v.garment}</div>
+        <div class="grid grid-cols-2 gap-3 p-3 bg-surface-container-low border border-light-sand rounded-lg tabular-nums">
+          <div>Shoulder: <strong>${v.shoulder}"</strong></div>
+          <div>Bust: <strong>${v.bust}"</strong></div>
+          <div>Waist: <strong>${v.waist}"</strong></div>
+          <div>Hip: <strong>${v.hip}"</strong></div>
+          <div>Blouse Length: <strong>${v.blouseLength}"</strong></div>
+          <div>Sleeve Length: <strong>${v.sleeveLength}"</strong></div>
+          <div>Armhole: <strong>${v.armhole}"</strong></div>
+          <div>Front Neck: <strong>${v.frontNeck}"</strong></div>
+          <div>Back Neck: <strong>${v.backNeck}"</strong></div>
+        </div>
+        <div class="p-3 bg-soft-beige/40 border border-light-sand rounded-lg">
+          <div class="font-label-sm text-label-sm text-warm-grey mb-1">Notes</div>
+          <div>${v.notes}</div>
+        </div>
+      `;
+      const modal = document.getElementById('detailModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function openCompare(versionKey) {
+      const v = versionsData[versionKey];
+      if (!v) return;
+      const currentBust = parseFloat(document.getElementById('bust').value) || 0;
+      const currentWaist = parseFloat(document.getElementById('waist').value) || 0;
+      const currentLength = parseFloat(document.getElementById('blouseLength').value) || 0;
+
+      const diff = (curr, prev) => {
+        const d = (curr - prev).toFixed(2);
+        return d > 0 ? `+${d}"` : `${d}"`;
+      };
+
+      document.getElementById('modalTitle').textContent = `Compare Current Draft vs ${v.label}`;
+      document.getElementById('modalBody').innerHTML = `
+        <div class="text-warm-grey font-caption text-caption mb-2">Comparing active form against ${v.orderId} (${v.date})</div>
+        <table class="w-full text-left border-collapse tabular-nums">
+          <thead>
+            <tr class="border-b border-light-sand text-warm-grey font-label-sm text-label-sm">
+              <th class="py-2">Field</th>
+              <th class="py-2">${v.label}</th>
+              <th class="py-2">Current Draft</th>
+              <th class="py-2">Delta</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-sand">
+            <tr>
+              <td class="py-2">Bust</td>
+              <td class="py-2">${v.bust}"</td>
+              <td class="py-2 font-semibold">${currentBust}"</td>
+              <td class="py-2 text-secondary font-medium">${diff(currentBust, v.bust)}</td>
+            </tr>
+            <tr>
+              <td class="py-2">Waist</td>
+              <td class="py-2">${v.waist}"</td>
+              <td class="py-2 font-semibold">${currentWaist}"</td>
+              <td class="py-2 text-secondary font-medium">${diff(currentWaist, v.waist)}</td>
+            </tr>
+            <tr>
+              <td class="py-2">Blouse Length</td>
+              <td class="py-2">${v.blouseLength}"</td>
+              <td class="py-2 font-semibold">${currentLength}"</td>
+              <td class="py-2 text-secondary font-medium">${diff(currentLength, v.blouseLength)}</td>
+            </tr>
+          </tbody>
+        </table>
+      `;
+      const modal = document.getElementById('detailModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('detailModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('measurementForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const feedback = document.getElementById('saveFeedback');
+      feedback.classList.remove('hidden');
+      setTimeout(() => feedback.classList.add('hidden'), 3500);
+    });
+  </script>
+</body></html>

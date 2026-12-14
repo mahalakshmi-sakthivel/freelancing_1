@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: #fcf9f3;
+    color: #33271f;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+mark.search-highlight {
+  background-color: #fbe0a6;
+  color: #281808;
+  padding: 0 2px;
+  border-radius: 2px;
+  font-weight: 600;
+}

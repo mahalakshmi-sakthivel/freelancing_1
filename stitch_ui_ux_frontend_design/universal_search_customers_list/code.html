@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mithila Designers — Universal Search &amp; Customers Directory</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-lowest": "#ffffff",
+            "cream-surface": "#FFFEFB",
+            "on-error": "#ffffff",
+            "tertiary-fixed-dim": "#dec48c",
+            "secondary-fixed-dim": "#ffb77b",
+            "on-secondary-container": "#703c00",
+            "on-primary-fixed": "#281808",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#5a481c",
+            "light-sand": "#E5D9C8",
+            "on-tertiary-fixed": "#251a00",
+            "secondary": "#8f4e00",
+            "on-error-container": "#93000a",
+            "surface-variant": "#e5e2dc",
+            "on-primary-fixed-variant": "#57432f",
+            "surface": "#fcf9f3",
+            "surface-container-highest": "#e5e2dc",
+            "inverse-on-surface": "#f3f0ea",
+            "on-tertiary-fixed-variant": "#564419",
+            "on-tertiary-container": "#d1b781",
+            "on-surface": "#1c1c18",
+            "on-background": "#1c1c18",
+            "on-tertiary": "#ffffff",
+            "surface-container": "#f0eee8",
+            "surface-tint": "#715a45",
+            "tertiary-fixed": "#fbe0a6",
+            "tertiary": "#413207",
+            "on-secondary-fixed": "#2e1500",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#4e453e",
+            "secondary-fixed": "#ffdcc2",
+            "error": "#ba1a1a",
+            "soft-beige": "#EFE6D8",
+            "surface-dim": "#dcdad4",
+            "primary": "#42301d",
+            "on-primary": "#ffffff",
+            "surface-bright": "#fcf9f3",
+            "surface-container-low": "#f6f3ed",
+            "warm-grey": "#81766B",
+            "inverse-surface": "#31312d",
+            "on-secondary-fixed-variant": "#6d3a00",
+            "on-primary-container": "#d2b59b",
+            "primary-fixed": "#fcddc2",
+            "outline": "#80756c",
+            "inverse-primary": "#dfc1a7",
+            "primary-container": "#5b4632",
+            "surface-container-high": "#ebe8e2",
+            "outline-variant": "#d2c4ba",
+            "background": "#fcf9f3",
+            "deep-brown": "#33271F",
+            "secondary-container": "#fda554",
+            "primary-fixed-dim": "#dfc1a7"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["EB Garamond"],
+            "display-lg-mobile": ["EB Garamond"],
+            "display-lg": ["EB Garamond"],
+            "headline-sm": ["EB Garamond"],
+            "title-md": ["Inter"],
+            "label-sm": ["Inter"],
+            "headline-md": ["EB Garamond"],
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "caption": ["Inter"],
+            "label-lg": ["Inter"],
+            "headline-lg": ["EB Garamond"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "caption": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    mark.search-highlight {
+      background-color: #fbe0a6;
+      color: #281808;
+      padding: 0 2px;
+      border-radius: 2px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<!-- Left Sidebar (SideNavBar) -->
+<aside class="bg-cream-surface dark:bg-inverse-surface fixed left-0 top-0 h-screen w-64 z-40 border-r border-light-sand dark:border-outline-variant hidden lg:block">
+<div class="flex flex-col justify-between h-full py-6 px-4">
+<div>
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2 pb-6 border-b border-light-sand">
+<img class="w-10 h-10 rounded-full object-cover border border-light-sand bg-soft-beige shrink-0" data-alt="Warm, editorial portrait illustration of a South Indian boutique owner in a cream handloom silk saree with subtle gold zari border, soft warm ivory studio lighting, minimalist luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmuz56T8eOw80Z_tlhENP8Ur2o2NYvVQAdaNsjc1n9IMy_yB0uV-23N0wIftIQWGFdwJvUtae8sraPhFStMMqsvlLmJjs8F18fWXeRq9qqh6smOe_9q76yxmrj1R-Kgc5aGNx66YO2mh6nBTUAqFmxf450bX6yz3Qy8Hg9RFta9EaAHVkuJKTn67AXZNznjT_nZrDQ46S-QSeiGf0sEZ64zlFfgLxBQCJK7jDNn3jn"/>
+<div class="min-w-0">
+<div class="font-headline-sm text-headline-sm text-deep-brown dark:text-inverse-on-surface truncate">Mithila Designers</div>
+<div class="font-caption text-caption text-warm-grey">Owner Dashboard</div>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Owner Dashboard Navigation" class="mt-6 space-y-1">
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" data-icon="dashboard" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span>Overview</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" data-icon="group" href="#">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span>Customers</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 py-2.5 text-primary dark:text-inverse-primary font-semibold border-l-2 border-primary dark:border-inverse-primary pl-3 bg-soft-beige/60 rounded-r transition-colors duration-150 font-label-lg text-label-lg" data-icon="search" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">search</span>
+<span>Search</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" data-icon="shopping_bag" href="#">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span>Orders</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" data-icon="straighten" href="#">
+<span class="material-symbols-outlined text-[20px]">straighten</span>
+<span>Measurements</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" data-icon="payments" href="#">
+<span class="material-symbols-outlined text-[20px]">payments</span>
+<span>Payments</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" data-icon="currency_exchange" href="#">
+<span class="material-symbols-outlined text-[20px]">currency_exchange</span>
+<span>Refunds</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" data-icon="history" href="#">
+<span class="material-symbols-outlined text-[20px]">history</span>
+<span>History</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" data-icon="backup" href="#">
+<span class="material-symbols-outlined text-[20px]">backup</span>
+<span>Backups</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" data-icon="settings" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+</div>
+<!-- Bottom Boutique Status -->
+<div class="px-3 py-3 bg-surface-container-low border border-light-sand rounded-lg">
+<div class="font-label-sm text-label-sm text-deep-brown">Atelier Status</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-caption text-caption text-on-surface-variant">14 Active Bridal Orders</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Wrapper -->
+<div class="lg:pl-64 min-h-screen flex flex-col">
+<!-- Top Bar (TopNavBar) -->
+<header class="bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-md docked full-width top-0 sticky z-30 border-b border-light-sand dark:border-outline-variant">
+<div class="flex justify-between items-center w-full px-6 py-3">
+<div class="flex items-center gap-4">
+<button aria-label="Toggle Menu" class="lg:hidden p-1.5 text-deep-brown hover:bg-soft-beige rounded" data-icon="menu" id="mobileMenuBtn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="font-title-md text-title-md text-deep-brown dark:text-inverse-on-surface">Owner Workspace</span>
+<span class="hidden sm:inline-block text-warm-grey">/</span>
+<span class="hidden sm:inline-block font-label-lg text-label-lg text-on-surface-variant">Universal Search &amp; Customers Directory</span>
+</div>
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full object-cover border border-light-sand" data-alt="Minimalist avatar of Mithila Designers boutique owner in warm ivory and mocha brown tones, clean studio portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeQ3zOILoDlrowDiA_UoSNSJmKo-uRMGbjbCeDv7fCjjfzM7LtcyzbEzUEzUQwDiRF04VrHXiJv6KEt-6NZV-G-y1AHytht0ONRkCioYorEOR0cXtPhjs6muNysQgUQgp5z6tnjnRVfl2DikWqrXjMhG6zL0dV1wrAgT1c4uSA0iZRim2MUUhL4KDMnsBwmBPB38zpLxwjEMWdVZOFLBMyF-tmshGrrrjb10C26fmX"/>
+<button class="flex items-center gap-1.5 px-2.5 py-1.5 text-on-surface-variant dark:text-surface-variant hover:bg-soft-beige dark:hover:bg-surface-container-highest rounded transition-colors duration-150 font-label-lg text-label-lg" data-icon="logout" title="Sign out" type="button">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span class="hidden sm:inline">Logout</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Workspace -->
+<main class="flex-1 px-6 py-6 max-w-7xl w-full mx-auto space-y-6">
+<!-- Page Header & Primary CTA -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-deep-brown">Universal Search &amp; Customers</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Search across all customers, bespoke orders, phone numbers, addresses, and garment types.
+          </p>
+</div>
+<button class="inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-primary-container text-cream-surface rounded-lg font-label-lg text-label-lg hover:bg-primary transition-colors duration-150 shrink-0" data-icon="person_add" id="openAddCustomerBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">person_add</span>
+<span>+ Add Customer</span>
+</button>
+</div>
+<!-- Universal Search Bar & Filter Chips Card -->
+<section class="bg-cream-surface border border-light-sand rounded-xl p-5 space-y-4">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-warm-grey text-[22px]" data-icon="search">search</span>
+<input class="w-full pl-12 pr-24 py-3.5 bg-cream-surface border border-light-sand rounded-lg font-body-lg text-body-lg text-deep-brown placeholder:text-warm-grey focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-colors" id="universalSearchInput" placeholder="Search by partial name, phone number, Customer ID, Order ID, address, or garment (e.g. Maggam Blouse, Pattu Pavadai)..." type="text" value="Kanchipuram"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 px-2.5 py-1 text-warm-grey hover:text-deep-brown hover:bg-soft-beige rounded font-label-sm text-label-sm transition-colors" id="clearSearchBtn" type="button">
+            Clear
+          </button>
+</div>
+<!-- Filter Chips -->
+<div class="flex flex-wrap items-center justify-between gap-3">
+<div aria-label="Search Filters" class="flex flex-wrap items-center gap-2" role="group">
+<button class="filter-chip px-3 py-1.5 rounded-lg font-label-lg text-label-lg bg-primary-container text-cream-surface transition-colors" data-filter="All" type="button">
+              All
+            </button>
+<button class="filter-chip px-3 py-1.5 rounded-lg font-label-lg text-label-lg bg-surface-container-low text-deep-brown border border-light-sand hover:bg-soft-beige transition-colors" data-filter="Customers" type="button">
+              Customers
+            </button>
+<button class="filter-chip px-3 py-1.5 rounded-lg font-label-lg text-label-lg bg-surface-container-low text-deep-brown border border-light-sand hover:bg-soft-beige transition-colors" data-filter="Orders" type="button">
+              Orders
+            </button>
+<button class="filter-chip px-3 py-1.5 rounded-lg font-label-lg text-label-lg bg-surface-container-low text-deep-brown border border-light-sand hover:bg-soft-beige transition-colors" data-filter="Outstanding Balance" type="button">
+              Outstanding Balance
+            </button>
+<button class="filter-chip px-3 py-1.5 rounded-lg font-label-lg text-label-lg bg-surface-container-low text-deep-brown border border-light-sand hover:bg-soft-beige transition-colors" data-filter="Active Orders" type="button">
+              Active Orders
+            </button>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant tabular-nums">
+            Showing <span class="font-semibold text-deep-brown" id="matchCount">6</span> matching records
+          </div>
+</div>
+</section>
+<!-- Results Table -->
+<section class="bg-cream-surface border border-light-sand rounded-xl overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-light-sand">
+<th class="py-3.5 px-4 font-label-sm text-label-sm text-on-surface-variant">Customer ID</th>
+<th class="py-3.5 px-4 font-label-sm text-label-sm text-on-surface-variant">Name &amp; Address</th>
+<th class="py-3.5 px-4 font-label-sm text-label-sm text-on-surface-variant">Phone</th>
+<th class="py-3.5 px-4 font-label-sm text-label-sm text-on-surface-variant">Latest Order</th>
+<th class="py-3.5 px-4 font-label-sm text-label-sm text-on-surface-variant text-right">Outstanding Balance</th>
+<th class="py-3.5 px-4 font-label-sm text-label-sm text-on-surface-variant">Last Updated</th>
+<th class="py-3.5 px-4 font-label-sm text-label-sm text-on-surface-variant text-right">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-light-sand" id="resultsTableBody">
+<!-- Rows populated by JS -->
+</tbody>
+</table>
+</div>
+<!-- Empty State (hidden by default) -->
+<div class="hidden py-12 px-6 text-center" id="emptyState">
+<span class="material-symbols-outlined text-warm-grey text-[40px]" data-icon="search_off">search_off</span>
+<h3 class="font-headline-sm text-headline-sm text-deep-brown mt-2">No matching records found</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Try adjusting your search query or switching filter chips.
+          </p>
+</div>
+</section>
+</main>
+</div>
+<!-- Add Customer Modal -->
+<div class="hidden fixed inset-0 z-50 bg-deep-brown/40 backdrop-blur-xs flex items-center justify-center p-4" id="addCustomerModal">
+<div class="bg-cream-surface border border-light-sand rounded-xl max-w-lg w-full p-6 space-y-5">
+<div class="flex items-center justify-between border-b border-light-sand pb-3">
+<h2 class="font-headline-sm text-headline-sm text-deep-brown">Add New Customer</h2>
+<button class="text-warm-grey hover:text-deep-brown p-1 rounded" data-icon="close" id="closeModalBtn" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<form class="space-y-4" id="addCustomerForm">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1">Full Name</label>
+<input class="w-full px-3 py-2 bg-cream-surface border border-light-sand rounded-lg font-body-md text-body-md text-deep-brown focus:outline-none focus:border-primary-container" placeholder="e.g. Ananya Krishnan" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1">Phone Number</label>
+<input class="w-full px-3 py-2 bg-cream-surface border border-light-sand rounded-lg font-body-md text-body-md text-deep-brown focus:outline-none focus:border-primary-container" placeholder="+91 98401 22345" required="" type="tel"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-deep-brown mb-1">Address</label>
+<input class="w-full px-3 py-2 bg-cream-surface border border-light-sand rounded-lg font-body-md text-body-md text-deep-brown focus:outline-none focus:border-primary-container" placeholder="e.g. 14, Luz Church Road, Mylapore, Chennai" type="text"/>
+</div>
+<div class="flex justify-end gap-3 pt-2">
+<button class="px-4 py-2 bg-cream-surface border border-light-sand text-deep-brown rounded-lg font-label-lg text-label-lg hover:bg-soft-beige" id="cancelModalBtn" type="button">Cancel</button>
+<button class="px-4 py-2 bg-primary-container text-cream-surface rounded-lg font-label-lg text-label-lg hover:bg-primary" type="submit">Save Customer</button>
+</div>
+</form>
+</div>
+</div>
+<script>
+    const records = [
+      {
+        id: "MD-1042",
+        name: "Lakshmi Narayanan",
+        address: "22, East Mada Street, Mylapore, Chennai",
+        phone: "+91 98402 45120",
+        latestOrderId: "ORD-8841",
+        garment: "Kanchipuram Bridal Maggam Blouse",
+        orderStatus: "Active",
+        balance: 6500,
+        lastUpdated: "Today, 11:20 AM"
+      },
+      {
+        id: "MD-1039",
+        name: "Divya Subramanian",
+        address: "8, Boat Club Road, RA Puram, Chennai",
+        phone: "+91 98410 78932",
+        latestOrderId: "ORD-8837",
+        garment: "Kanchipuram Pattu Pavadai & Choli",
+        orderStatus: "Active",
+        balance: 3200,
+        lastUpdated: "Yesterday, 4:45 PM"
+      },
+      {
+        id: "MD-1034",
+        name: "Meenakshi Sundaram",
+        address: "45, 2nd Main Road, Gandhi Nagar, Adyar",
+        phone: "+91 97909 11234",
+        latestOrderId: "ORD-8829",
+        garment: "Kanchipuram Silk Saree Fall & Zigzag + Blouse",
+        orderStatus: "Completed",
+        balance: 0,
+        lastUpdated: "18 Feb 2025"
+      },
+      {
+        id: "MD-1028",
+        name: "Priyadharshini Venkat",
+        address: "19, Besant Avenue, Adyar, Chennai",
+        phone: "+91 98844 65019",
+        latestOrderId: "ORD-8815",
+        garment: "Kanchipuram Zari Kasavu Bridal Lehenga",
+        orderStatus: "Active",
+        balance: 14500,
+        lastUpdated: "16 Feb 2025"
+      },
+      {
+        id: "MD-1021",
+        name: "Harini Rajagopal",
+        address: "7, Poes Garden, Teynampet, Chennai",
+        phone: "+91 99401 33489",
+        latestOrderId: "ORD-8798",
+        garment: "Aari Work Velvet Reception Blouse",
+        orderStatus: "Active",
+        balance: 4800,
+        lastUpdated: "14 Feb 2025"
+      },
+      {
+        id: "MD-1015",
+        name: "Sowmya Balasubramanian",
+        address: "112, Anna Nagar East, Chennai",
+        phone: "+91 98407 90211",
+        latestOrderId: "ORD-8782",
+        garment: "Kanchipuram Temple Border Anarkali",
+        orderStatus: "Completed",
+        balance: 0,
+        lastUpdated: "10 Feb 2025"
+      }
+    ];
+
+    let activeFilter = "All";
+    const searchInput = document.getElementById("universalSearchInput");
+    const clearBtn = document.getElementById("clearSearchBtn");
+    const tableBody = document.getElementById("resultsTableBody");
+    const matchCountEl = document.getElementById("matchCount");
+    const emptyStateEl = document.getElementById("emptyState");
+    const filterChips = document.querySelectorAll(".filter-chip");
+
+    function escapeRegExp(str) {
+      return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    function highlightText(text, query) {
+      if (!query.trim()) return text;
+      const regex = new RegExp(`(${escapeRegExp(query.trim())})`, "gi");
+      return text.replace(regex, '<mark class="search-highlight">$1</mark>');
+    }
+
+    function formatINR(amount) {
+      return "₹" + amount.toLocaleString("en-IN");
+    }
+
+    function renderTable() {
+      const query = searchInput.value.trim().toLowerCase();
+
+      const filtered = records.filter((rec) => {
+        // Filter chip logic
+        if (activeFilter === "Outstanding Balance" && rec.balance <= 0) return false;
+        if (activeFilter === "Active Orders" && rec.orderStatus !== "Active") return false;
+        if (activeFilter === "Orders" && !rec.latestOrderId) return false;
+
+        // Universal search logic
+        if (!query) return true;
+        const searchable = [
+          rec.id,
+          rec.name,
+          rec.address,
+          rec.phone,
+          rec.latestOrderId,
+          rec.garment
+        ].join(" ").toLowerCase();
+
+        return searchable.includes(query);
+      });
+
+      matchCountEl.textContent = filtered.length;
+
+      if (filtered.length === 0) {
+        tableBody.innerHTML = "";
+        emptyStateEl.classList.remove("hidden");
+        return;
+      }
+
+      emptyStateEl.classList.add("hidden");
+      const rawQuery = searchInput.value;
+
+      tableBody.innerHTML = filtered.map((rec) => {
+        const balanceBadge = rec.balance > 0
+          ? `<span class="inline-flex items-center px-2 py-0.5 rounded-lg bg-tertiary-fixed text-deep-brown font-label-sm text-label-sm tabular-nums">${formatINR(rec.balance)}</span>`
+          : `<span class="font-body-md text-body-md text-warm-grey tabular-nums">Settled</span>`;
+
+        const orderStatusPill = rec.orderStatus === "Active"
+          ? `<span class="inline-block ml-1.5 px-1.5 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed font-caption text-caption">Active</span>`
+          : `<span class="inline-block ml-1.5 px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant font-caption text-caption">Completed</span>`;
+
+        return `
+          <tr class="hover:bg-soft-beige/60 transition-colors">
+            <td class="py-3.5 px-4 font-label-lg text-label-lg text-deep-brown tabular-nums whitespace-nowrap">
+              ${highlightText(rec.id, rawQuery)}
+            </td>
+            <td class="py-3.5 px-4">
+              <div class="font-label-lg text-label-lg text-deep-brown">${highlightText(rec.name, rawQuery)}</div>
+              <div class="font-caption text-caption text-on-surface-variant mt-0.5">${highlightText(rec.address, rawQuery)}</div>
+            </td>
+            <td class="py-3.5 px-4 font-body-md text-body-md text-deep-brown tabular-nums whitespace-nowrap">
+              ${highlightText(rec.phone, rawQuery)}
+            </td>
+            <td class="py-3.5 px-4">
+              <div class="flex items-center flex-wrap">
+                <span class="font-label-sm text-label-sm text-primary tabular-nums">${highlightText(rec.latestOrderId, rawQuery)}</span>
+                ${orderStatusPill}
+              </div>
+              <div class="font-body-md text-body-md text-on-surface-variant mt-0.5">${highlightText(rec.garment, rawQuery)}</div>
+            </td>
+            <td class="py-3.5 px-4 text-right whitespace-nowrap">
+              ${balanceBadge}
+            </td>
+            <td class="py-3.5 px-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap">
+              ${rec.lastUpdated}
+            </td>
+            <td class="py-3.5 px-4 text-right whitespace-nowrap">
+              <a href="#" class="inline-flex items-center gap-1 px-3 py-1.5 bg-cream-surface border border-light-sand text-deep-brown rounded-lg font-label-sm text-label-sm hover:bg-soft-beige transition-colors">
+                <span>View Profile</span>
+                <span class="material-symbols-outlined text-[16px]" data-icon="arrow_forward">arrow_forward</span>
+              </a>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    searchInput.addEventListener("input", renderTable);
+
+    clearBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      searchInput.focus();
+      renderTable();
+    });
+
+    filterChips.forEach((chip) => {
+      chip.addEventListener("click", () => {
+        activeFilter = chip.dataset.filter;
+        filterChips.forEach((c) => {
+          if (c.dataset.filter === activeFilter) {
+            c.className = "filter-chip px-3 py-1.5 rounded-lg font-label-lg text-label-lg bg-primary-container text-cream-surface transition-colors";
+          } else {
+            c.className = "filter-chip px-3 py-1.5 rounded-lg font-label-lg text-label-lg bg-surface-container-low text-deep-brown border border-light-sand hover:bg-soft-beige transition-colors";
+          }
+        });
+        renderTable();
+      });
+    });
+
+    // Modal interactions
+    const modal = document.getElementById("addCustomerModal");
+    document.getElementById("openAddCustomerBtn").addEventListener("click", () => modal.classList.remove("hidden"));
+    document.getElementById("closeModalBtn").addEventListener("click", () => modal.classList.add("hidden"));
+    document.getElementById("cancelModalBtn").addEventListener("click", () => modal.classList.add("hidden"));
+    document.getElementById("addCustomerForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      modal.classList.add("hidden");
+    });
+
+    // Initial render
+    renderTable();
+  </script>
+</body></html>

@@ -1,0 +1,33 @@
+name: Nightly Encrypted Offsite Backup
+
+on:
+  schedule:
+    - cron: "30 20 * * *" # 02:00 AM IST daily
+  workflow_dispatch:
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - name: Generate and verify encrypted backup snapshot
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          BACKUP_ENCRYPTION_PASSPHRASE: ${{ secrets.BACKUP_ENCRYPTION_PASSPHRASE }}
+          BACKUP_OUTPUT_DIR: ./offsite-snapshot
+        run: |
+          npx tsx scripts/backup-offsite.ts
+          BACKUP_FILE=$(ls -t ./offsite-snapshot/*.enc | head -n 1)
+          npx tsx scripts/verify-backup.ts "$BACKUP_FILE"
+      - name: Upload encrypted backup artifact (private workflow retention)
+        uses: actions/upload-artifact@v4
+        with:
+          name: mithila-encrypted-backup-${{ github.run_id }}
+          path: ./offsite-snapshot/*.enc*
+          retention-days: 90

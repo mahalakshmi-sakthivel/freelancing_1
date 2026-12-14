@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <rect width="600" height="800" fill="#FAF7F1"/>
+  <rect x="24" y="24" width="552" height="752" rx="12" fill="#FFFEFB" stroke="#E5D9C8" stroke-width="2"/>
+  <path d="M248 160 C278 148 322 148 352 160 L405 235 L378 268 L355 246 L358 575 L242 575 L245 246 L222 268 L195 235 Z" stroke="#5B4632" stroke-width="2.5" fill="#F6F3ED"/>
+  <path d="M275 162 L300 225 L325 162" stroke="#8F4E00" stroke-width="2"/>
+  <text x="300" y="720" text-anchor="middle" fill="#5B4632" font-family="Georgia, serif" font-size="22">Casual Cotton Kurti</text>
+  <text x="300" y="748" text-anchor="middle" fill="#81766B" font-family="sans-serif" font-size="13">Sample Silhouette Slot — Owner Photo Pending</text>
+</svg>

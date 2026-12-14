@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bridal Studio — Mithila Designers</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-lowest": "#ffffff",
+            "cream-surface": "#FFFEFB",
+            "on-error": "#ffffff",
+            "tertiary-fixed-dim": "#dec48c",
+            "secondary-fixed-dim": "#ffb77b",
+            "on-secondary-container": "#703c00",
+            "on-primary-fixed": "#281808",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#5a481c",
+            "light-sand": "#E5D9C8",
+            "on-tertiary-fixed": "#251a00",
+            "secondary": "#8f4e00",
+            "on-error-container": "#93000a",
+            "surface-variant": "#e5e2dc",
+            "on-primary-fixed-variant": "#57432f",
+            "surface": "#fcf9f3",
+            "surface-container-highest": "#e5e2dc",
+            "inverse-on-surface": "#f3f0ea",
+            "on-tertiary-fixed-variant": "#564419",
+            "on-tertiary-container": "#d1b781",
+            "on-surface": "#1c1c18",
+            "on-background": "#1c1c18",
+            "on-tertiary": "#ffffff",
+            "surface-container": "#f0eee8",
+            "surface-tint": "#715a45",
+            "tertiary-fixed": "#fbe0a6",
+            "tertiary": "#413207",
+            "on-secondary-fixed": "#2e1500",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#4e453e",
+            "secondary-fixed": "#ffdcc2",
+            "error": "#ba1a1a",
+            "soft-beige": "#EFE6D8",
+            "surface-dim": "#dcdad4",
+            "primary": "#42301d",
+            "on-primary": "#ffffff",
+            "surface-bright": "#fcf9f3",
+            "surface-container-low": "#f6f3ed",
+            "warm-grey": "#81766B",
+            "inverse-surface": "#31312d",
+            "on-secondary-fixed-variant": "#6d3a00",
+            "on-primary-container": "#d2b59b",
+            "primary-fixed": "#fcddc2",
+            "outline": "#80756c",
+            "inverse-primary": "#dfc1a7",
+            "primary-container": "#5b4632",
+            "surface-container-high": "#ebe8e2",
+            "outline-variant": "#d2c4ba",
+            "background": "#fcf9f3",
+            "deep-brown": "#33271F",
+            "secondary-container": "#fda554",
+            "primary-fixed-dim": "#dfc1a7"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["EB Garamond"],
+            "display-lg-mobile": ["EB Garamond"],
+            "display-lg": ["EB Garamond"],
+            "headline-sm": ["EB Garamond"],
+            "title-md": ["Inter"],
+            "label-sm": ["Inter"],
+            "headline-md": ["EB Garamond"],
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "caption": ["Inter"],
+            "label-lg": ["Inter"],
+            "headline-lg": ["EB Garamond"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "caption": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-lg text-body-lg antialiased selection:bg-tertiary-fixed selection:text-deep-brown">
+<!-- TopNavBar (Public Header) -->
+<header class="bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-md docked full-width top-0 sticky z-50 border-b border-light-sand dark:border-outline-variant">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-6 py-4">
+<a class="flex items-center gap-3 group" href="#">
+<img alt="Mithila Designers Logo" class="w-10 h-10 object-contain rounded-lg border border-light-sand bg-cream-surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5_MfS5D7D3YrWZXnXQ44jr3BhYIDCcuElqEUXKhqN_fbzFHnUPd18ST5vdwPP989MP6lh7hCN5jor_RNgDOMMfknAMeYFrliX4N5hCXxnopObJfjGApxj8iqIibuxvN8-XsQ0N_YpGyrpNtn4sjllXy9iwICRxDBcxIUz7nbhQteYEuOV4ji7ihgQD5R0PbvrK8w_I1ty4bDD9biQ3hD2D3oh3YU0CS7MZbByDd4i"/>
+<span class="font-headline-md text-headline-md text-deep-brown dark:text-inverse-on-surface tracking-tight font-bold">Mithila Designers</span>
+</a>
+<nav aria-label="Main Navigation" class="hidden md:flex items-center gap-7">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Home</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Women's Collection</a>
+<a aria-current="page" class="font-label-lg text-label-lg text-primary dark:text-inverse-primary border-b-2 border-primary dark:border-inverse-primary pb-1 font-medium transition-colors duration-200" href="#">Bridal Studio</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Services</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Design Gallery</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-primary-container text-cream-surface font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 active:scale-95" href="#consultation">
+          Book an Appointment
+        </a>
+<button aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-deep-brown hover:bg-soft-beige transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden md:hidden bg-cream-surface border-t border-light-sand px-6 py-4 space-y-3" id="mobile-menu">
+<a class="block font-label-lg text-label-lg text-on-surface-variant py-1.5" href="#">Home</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant py-1.5" href="#">Women's Collection</a>
+<a class="block font-label-lg text-label-lg text-primary font-semibold py-1.5" href="#">Bridal Studio</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant py-1.5" href="#">Services</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant py-1.5" href="#">Design Gallery</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant py-1.5" href="#">Contact</a>
+</div>
+</header>
+<main>
+<!-- Bridal Hero Section -->
+<section class="bg-surface pt-10 pb-16 md:py-20">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+<div class="lg:col-span-7 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-tertiary-fixed text-deep-brown font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-base">auto_awesome</span>
+<span>South Indian Bridal Couture</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-deep-brown">
+              Bridal Studio — Bespoke Trousseau &amp; Blouse Craftsmanship
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+              Every bridal blouse at Mithila Designers is drafted from scratch to your exact posture and silhouette, uniting heritage maggam, aari, and zari handwork with effortless comfort for your wedding ceremonies.
+            </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary-container text-cream-surface font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" href="#consultation">
+<span>Book Bridal Consultation</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-cream-surface border border-light-sand text-deep-brown font-label-lg text-label-lg hover:border-secondary transition-colors duration-200" href="#craftsmanship-details">
+<span>Explore Craftsmanship</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="relative rounded-xl overflow-hidden bg-cream-surface border border-light-sand p-3">
+<div class="aspect-[3/4] rounded-lg overflow-hidden bg-soft-beige">
+<img alt="Ornate South Indian bridal maggam-work blouse with intricate gold zari, zardosi, and pearl hand-embroidery on rich mocha brown silk" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUPxP9C-jBk-jUUy2r-s5YazqEZiafxj3s1uGq0zfYoCel2WoHPewlledGW6thWiPik20bb_aoUv7Qmm4IDRhkCFVQsabW836aDfvnzVozIf4sraPidfaZJkU8sSfK-4mb_B6cAqzRONz5W9r4TdOGnvSiYoyCyEFQacCIaPbwWyykypOluSKWGa0BShBIIxvkdcnAoRBfo6UqV3LIuhl4dQuSo0cydgfhMSW71H7p"/>
+</div>
+<div class="pt-3 pb-1 px-2 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-warm-grey">Handcrafted Maggam &amp; Zardosi</span>
+<span class="font-label-sm text-label-sm text-secondary">Bespoke Bridal Fit</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Prominent Offer Banner -->
+<section class="py-6 bg-soft-beige border-y border-light-sand" id="consultation">
+<div class="max-w-7xl mx-auto px-6">
+<div class="bg-cream-surface border border-light-sand rounded-xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+<div class="flex items-start gap-4">
+<div class="w-11 h-11 rounded-lg bg-tertiary-fixed flex items-center justify-center shrink-0 text-deep-brown">
+<span class="material-symbols-outlined">loyalty</span>
+</div>
+<div class="space-y-1">
+<span class="inline-block px-2.5 py-0.5 rounded-lg bg-secondary-container text-deep-brown font-label-sm text-label-sm">Bridal Studio Offer</span>
+<p class="font-headline-sm text-headline-sm text-deep-brown">
+                Get 50% OFF on Saree Pre-Pleating when you book Bridal Blouse Stitching.
+              </p>
+</div>
+</div>
+<a class="shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary-container text-cream-surface font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" href="#saree-pre-pleating">
+<span>Book Bridal Consultation</span>
+<span class="material-symbols-outlined text-lg">calendar_month</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Dedicated Craftsmanship & Design Sections -->
+<section class="py-16 md:py-24 bg-surface" id="craftsmanship-details">
+<div class="max-w-7xl mx-auto px-6 space-y-12">
+<div class="max-w-2xl space-y-3">
+<span class="font-label-sm text-label-sm text-secondary">Artisanal Detailing</span>
+<h2 class="font-headline-lg text-headline-lg text-deep-brown">
+            Anatomy of a Bespoke Bridal Blouse
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            From structural front-neck balance to intricate hand-embroidered motifs, every angle is tailored to complement your bridal saree and heirloom jewellery.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1: Bridal Blouse Front View -->
+<article class="bg-cream-surface border border-light-sand rounded-xl overflow-hidden hover:border-secondary transition-colors duration-200 flex flex-col">
+<div class="aspect-[4/5] bg-soft-beige overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Editorial fashion photograph of a South Indian bridal blouse front view in rich mocha brown silk, featuring a tailored sweetheart neckline with delicate gold zari piping and pearl edging, warm studio lighting, luxury boutique aesthetic on a warm ivory backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2xVioW9jFEltB7FoA9Fl9bnAUHMYA0magkMvcJPQhTRcR1EFHyeStLB9m3jMSp5TRSJJ4IyKKgqOeTNP7Amr3OCmctlJKqiquv_y8f_45Ybo5DfWfcXMcvkBzEAQXia2b33M3eNd8w9ahMXg3XejS1r0XKCO9OS_C9IX6uxfOeuIkI8rLWoBl4qdpsYv3wUsOPrcG03Qy82Zc_NdyH45-bNIPHVQ6dogU1uRhTIDD"/>
+</div>
+<div class="p-6 space-y-2 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-brown">Bridal Blouse Front View</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Contoured princess-cut or katori structuring with custom neckline depth, ensuring clean drape and poised support beneath heavy bridal necklaces.
+              </p>
+</div>
+</article>
+<!-- Card 2: Back-Neck Design -->
+<article class="bg-cream-surface border border-light-sand rounded-xl overflow-hidden hover:border-secondary transition-colors duration-200 flex flex-col">
+<div class="aspect-[4/5] bg-soft-beige overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Editorial fashion photograph of an ornate South Indian bridal blouse back-neck design, featuring a deep scalloped arch framed by gold zardosi embroidery and handcrafted silk tassels, warm natural lighting, luxury boutique presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBszJDX3lktgQk8tAS8ljYYQ1vs6qKvn7q44T8B3f0X5bPP-qTiwe0aKjV_GXP-AX_ZXNNKlYkXaHqeu4eGBCz0vPhZsjXMDyFlqx_GF5N5Nx6HTVbK7kmZol69cLB6YQCcKfkns1ziQtcTpy4dcwGU0HXlam6fINom8i4IN4BgTSrqyeKwjcI_ByuQRHkX6G-td9gzzeRz8XFfGYc7D96SbbKkOKGjs8jF_rP_MgiM"/>
+</div>
+<div class="p-6 space-y-2 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-brown">Back-Neck Design</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Architectural temple arches, keyholes, and scalloped silhouettes finished with handcrafted latkans and precision hook-and-eye closures.
+              </p>
+</div>
+</article>
+<!-- Card 3: Maggam-Work Detail -->
+<article class="bg-cream-surface border border-light-sand rounded-xl overflow-hidden hover:border-secondary transition-colors duration-200 flex flex-col">
+<div class="aspect-[4/5] bg-soft-beige overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Macro editorial photograph of traditional South Indian maggam-work embroidery on silk fabric, showcasing raised gold zardosi coils, antique beads, and freshwater pearls stitched by hand, warm golden lighting, luxury couture aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1_ikrboaEVsWlsKcc8WincS0CgI9AdyPHpuJAHf7gnCBQf55yM4U8H9OE0baxZQH5xXb6J6MCI6tbsdN5XNaqWZ6uGzECxrBQ71yYf7maXsLPeZrfS5JO4XmAGurHrdGA03CS9X5rRRMWlYToHh76WxmYo520d-csVBLS3Va6gMs5buydCtayttEJK8b2E-7qVEz68vsM6Kerus93SbRHJikRNcuOJSz3WDcrS3lR"/>
+</div>
+<div class="p-6 space-y-2 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-brown">Maggam-Work Detail</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Intricate needlework crafted on a traditional wooden frame, layering antique dabka, cutdana, and pearl clusters for sculptural richness.
+              </p>
+</div>
+</article>
+<!-- Card 4: Aari/Embroidery Detail -->
+<article class="bg-cream-surface border border-light-sand rounded-xl overflow-hidden hover:border-secondary transition-colors duration-200 flex flex-col">
+<div class="aspect-[4/5] bg-soft-beige overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close-up editorial photograph of fine aari chain-stitch embroidery on warm beige and mocha silk, depicting delicate lotus and paisley motifs in silk thread and fine metallic yarn, soft studio lighting, luxury boutique aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdean-vXG96G3U6FO6ea2TwTkGfR2Jnh7cy8V26RKNaqVgZzNzMTue_3BD5lQWi6fuR-tfoZx24r1sLjxdJZ9Gw3iIhIIGrYZr_mT_rRgPirWJNb0vcg4nc5CQE4cAAuZCuZWHdjZ48Idt1XXGzEu5QLOV1NHjTb1UzY_zYTIqp8aghT8y7vGwF8NYGaldiVGi_RyxtpqCrqact2ahJ92N3xi82q863cGta3hAel2U"/>
+</div>
+<div class="p-6 space-y-2 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-brown">Aari/Embroidery Detail</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Fluid chain-stitch artistry rendering botanicals, peacocks, and temple motifs in silk resham threads that lie flat and supple against the skin.
+              </p>
+</div>
+</article>
+<!-- Card 5: Zari Detail -->
+<article class="bg-cream-surface border border-light-sand rounded-xl overflow-hidden hover:border-secondary transition-colors duration-200 flex flex-col">
+<div class="aspect-[4/5] bg-soft-beige overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Macro editorial photograph of shimmering gold zari threadwork and kasab borders on handloom silk, highlighting fine metallic weaving and delicate sequin accents, warm ivory and champagne gold palette, luxury boutique lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSv2bwmEJB44ryM3oww7TxHDdf5duM4eet3Ic-mW54DOMbkf55aoFUWypLwJuvrwaE0Xwl83kxTNIQNIIR9oA6Y4GXWqAPrYlhdkTrNM85wMLiOtsVrHuPtqqewovfFBu9M-yK2u63-dACWdItQsbOXgonxwlYqFr_gtWXAIXduCTyOrHUzrnS627FN7maEiwTs0lhvjpqxHyo1u7rQZNaxQnSZvLNHJAKWiTRPX6s"/>
+</div>
+<div class="p-6 space-y-2 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-brown">Zari Detail</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Luminous metallic zari borders, kasab accents, and custom sleeve cuffs calibrated to echo the exact weave and tone of your Kanjeevaram silk.
+              </p>
+</div>
+</article>
+<!-- Card 6: Coordinated Bridal Styling -->
+<article class="bg-cream-surface border border-light-sand rounded-xl overflow-hidden hover:border-secondary transition-colors duration-200 flex flex-col">
+<div class="aspect-[4/5] bg-soft-beige overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Editorial flat-lay photograph of coordinated South Indian bridal styling, pairing a custom-embroidered silk blouse with a folded Kanjeevaram saree, antique gold temple jewellery, and a matching potli bag on a warm ivory linen surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBERcAIxmemiLE8DkPPoBd5ohNUYi_J2j72QmfvP2HjTTQTCf-hCJYsNPmbU-wIdxIwuWKL3ZuSNkpCdTkugeolieHo1_Go9LQTjKKBKApSmeU3hsCeSh7LwU-fbU1qesRhjIn4CyqGaKq87ES8npbJMutlRGMaJnjR_mN5Qj6VP1zPYwRSHT2cfGmsfRsFg477Yi_xzBedwXda4KgqgBEb1j4IBfUY-3ZMFhK_B8Df"/>
+</div>
+<div class="p-6 space-y-2 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-deep-brown">Coordinated Bridal Styling</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Harmonized blouse, saree border, and trousseau accents—aligning colour undertones, motif scale, and sleeve proportions for a cohesive bridal look.
+              </p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Saree Pre-Pleating Highlight -->
+<section class="py-16 md:py-24 bg-soft-beige border-t border-light-sand" id="saree-pre-pleating">
+<div class="max-w-7xl mx-auto px-6">
+<div class="bg-cream-surface border border-light-sand rounded-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+<div class="lg:col-span-6 p-8 md:p-12 space-y-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-tertiary-fixed text-deep-brown font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-base">iron</span>
+<span>Ceremony-Ready Draping</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-deep-brown">
+              Saree Pre-Pleating &amp; Box Folding
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+              Step into your Muhurtham or reception without draping stress. Our studio steam-sets your pallu and waist pleats to your exact height and heel preference, neatly box-folded for effortless wear.
+            </p>
+<ul class="space-y-3 font-body-md text-body-md text-deep-brown">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span>Custom pallu width tailored to showcase zari borders</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span>Crisp, fabric-safe pressing for heavy Kanjeevaram and tissue silks</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+<span>50% OFF when paired with Bridal Blouse Stitching</span>
+</li>
+</ul>
+<div class="pt-2">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary-container text-cream-surface font-label-lg text-label-lg hover:bg-primary transition-colors duration-200" href="#consultation">
+<span>Book Bridal Consultation</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-6 h-full">
+<div class="aspect-[4/3] lg:aspect-auto lg:h-full bg-surface-container">
+<img alt="Neatly pre-pleated and folded South Indian silk sarees with gold zari borders arranged on a warm ivory and soft beige tailoring table" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJGImBnmUyBAbtrznyePo8izn9kYt6mcVM18k9Zi4ZXSWOJAqXjaXw3OCLP8wIUyWUlnHaZ8V4uckEqbzDLWjNSvFtnyabjAiW5nXs3xoA9-3OfO3okhkb90CJ9SsbSpra6JNGecOvebEOwuW2rQ-3Yd5lqJ7AzH_x5AdgDvCF7F0rdlL7HqVqPKV7PDnP2_7gpgdp1OVu2NYG_ZuH5QdZBOdlisKrEu0ADZyYGqxl"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-soft-beige dark:bg-inverse-surface docked full-width bottom border-t border-light-sand dark:border-outline-variant">
+<div class="w-full max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="md:col-span-2 space-y-4">
+<div class="flex items-center gap-3">
+<img alt="Mithila Designers Logo" class="w-9 h-9 object-contain rounded-lg border border-light-sand bg-cream-surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5_MfS5D7D3YrWZXnXQ44jr3BhYIDCcuElqEUXKhqN_fbzFHnUPd18ST5vdwPP989MP6lh7hCN5jor_RNgDOMMfknAMeYFrliX4N5hCXxnopObJfjGApxj8iqIibuxvN8-XsQ0N_YpGyrpNtn4sjllXy9iwICRxDBcxIUz7nbhQteYEuOV4ji7ihgQD5R0PbvrK8w_I1ty4bDD9biQ3hD2D3oh3YU0CS7MZbByDd4i"/>
+<span class="font-headline-md text-headline-md text-deep-brown dark:text-inverse-on-surface">Mithila Designers</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Handcrafted South Indian bespoke tailoring, maggam-work bridal blouses, and ceremony-ready saree pre-pleating.
+        </p>
+</div>
+<div class="space-y-3">
+<h3 class="font-headline-sm text-headline-sm text-deep-brown">Collections</h3>
+<ul class="space-y-2 font-body-md text-body-md">
+<li><a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">Home</a></li>
+<li><a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">About Us</a></li>
+<li><a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">Women's Collection</a></li>
+<li><a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">Girls' Collection</a></li>
+<li><a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">Kids' Collection</a></li>
+</ul>
+</div>
+<div class="space-y-3">
+<h3 class="font-headline-sm text-headline-sm text-deep-brown">Studio</h3>
+<ul class="space-y-2 font-body-md text-body-md">
+<li><a class="text-primary dark:text-inverse-primary font-medium hover:text-secondary transition-colors duration-200" href="#">Bridal Studio</a></li>
+<li><a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">Services</a></li>
+<li><a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">Design Gallery</a></li>
+<li><a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200" href="#">Contact</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-light-sand">
+<div class="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="font-caption text-caption text-warm-grey">
+          © 2025 Mithila Designers. Handcrafted South Indian Bespoke Tailoring &amp; Bridal Studio.
+        </p>
+</div>
+</div>
+</footer>
+<script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body></html>

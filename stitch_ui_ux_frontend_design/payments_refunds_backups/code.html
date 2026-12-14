@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mithila Designers — Payments, Refunds &amp; Backups</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-lowest": "#ffffff",
+            "cream-surface": "#FFFEFB",
+            "on-error": "#ffffff",
+            "tertiary-fixed-dim": "#dec48c",
+            "secondary-fixed-dim": "#ffb77b",
+            "on-secondary-container": "#703c00",
+            "on-primary-fixed": "#281808",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#5a481c",
+            "light-sand": "#E5D9C8",
+            "on-tertiary-fixed": "#251a00",
+            "secondary": "#8f4e00",
+            "on-error-container": "#93000a",
+            "surface-variant": "#e5e2dc",
+            "on-primary-fixed-variant": "#57432f",
+            "surface": "#fcf9f3",
+            "surface-container-highest": "#e5e2dc",
+            "inverse-on-surface": "#f3f0ea",
+            "on-tertiary-fixed-variant": "#564419",
+            "on-tertiary-container": "#d1b781",
+            "on-surface": "#1c1c18",
+            "on-background": "#1c1c18",
+            "on-tertiary": "#ffffff",
+            "surface-container": "#f0eee8",
+            "surface-tint": "#715a45",
+            "tertiary-fixed": "#fbe0a6",
+            "tertiary": "#413207",
+            "on-secondary-fixed": "#2e1500",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#4e453e",
+            "secondary-fixed": "#ffdcc2",
+            "error": "#ba1a1a",
+            "soft-beige": "#EFE6D8",
+            "surface-dim": "#dcdad4",
+            "primary": "#42301d",
+            "on-primary": "#ffffff",
+            "surface-bright": "#fcf9f3",
+            "surface-container-low": "#f6f3ed",
+            "warm-grey": "#81766B",
+            "inverse-surface": "#31312d",
+            "on-secondary-fixed-variant": "#6d3a00",
+            "on-primary-container": "#d2b59b",
+            "primary-fixed": "#fcddc2",
+            "outline": "#80756c",
+            "inverse-primary": "#dfc1a7",
+            "primary-container": "#5b4632",
+            "surface-container-high": "#ebe8e2",
+            "outline-variant": "#d2c4ba",
+            "background": "#fcf9f3",
+            "deep-brown": "#33271F",
+            "secondary-container": "#fda554",
+            "primary-fixed-dim": "#dfc1a7"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["EB Garamond"],
+            "display-lg-mobile": ["EB Garamond"],
+            "display-lg": ["EB Garamond"],
+            "headline-sm": ["EB Garamond"],
+            "title-md": ["Inter"],
+            "label-sm": ["Inter"],
+            "headline-md": ["EB Garamond"],
+            "body-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "caption": ["Inter"],
+            "label-lg": ["Inter"],
+            "headline-lg": ["EB Garamond"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "caption": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+      font-size: 20px;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Mobile Sidebar Backdrop -->
+<div class="fixed inset-0 bg-deep-brown/30 backdrop-blur-xs z-30 hidden md:hidden" id="sidebar-backdrop" onclick="toggleSidebar()"></div>
+<!-- Left SideNavBar (Shared Component) -->
+<aside class="bg-cream-surface dark:bg-inverse-surface fixed left-0 top-0 h-screen w-64 z-40 border-r border-light-sand dark:border-outline-variant transform -translate-x-full md:translate-x-0 transition-transform duration-200" id="sidebar">
+<div class="flex flex-col justify-between h-full py-6 px-4">
+<div>
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2 pb-6 mb-4 border-b border-light-sand dark:border-outline-variant">
+<div class="w-9 h-9 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="font-headline-sm text-headline-sm">M</span>
+</div>
+<div class="min-w-0">
+<div class="font-headline-sm text-headline-sm text-deep-brown dark:text-inverse-on-surface truncate">Mithila Designers</div>
+<div class="font-caption text-caption text-warm-grey truncate">Owner Dashboard</div>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Dashboard Navigation" class="space-y-1">
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Overview</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined">group</span>
+<span>Customers</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined">search</span>
+<span>Search</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span>Orders</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined">straighten</span>
+<span>Measurements</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 py-2 text-primary dark:text-inverse-primary font-semibold border-l-2 border-primary dark:border-inverse-primary pl-3 bg-soft-beige/60 rounded-r transition-colors duration-150 font-label-lg text-label-lg" href="/admin/payments">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span>Payments</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined">currency_exchange</span>
+<span>Refunds</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined">history</span>
+<span>History</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#backups-panel">
+<span class="material-symbols-outlined">backup</span>
+<span>Backups</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+</div>
+<!-- Bottom Owner Card -->
+<div class="pt-4 border-t border-light-sand dark:border-outline-variant flex items-center gap-3 px-2">
+<img alt="Mithila Designers Owner Avatar" class="w-9 h-9 rounded-full object-cover border border-light-sand shrink-0" data-alt="A warm, editorial portrait of a refined South Indian boutique owner in her late thirties wearing a handloom Kanjeevaram silk saree in muted ivory and bronze tones, photographed in soft natural studio lighting with a warm cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKwAa6YHHzO7SwsM9rGWHHzRcV-3oHGrZV-VTU7lehmnpvRsm-i3xLwTN8hHHn2KIBTrE1KjoCcJQTK8eZTrolYUN6TkhXXOovbCTl_4nj2-3rBv3APggc9kITbxAN-vfYjI3yswktcuFtc3p_WGjG5ddI3u8MGoK2UWdG__ktnBSKA1nA_EOWYAdhQ5Cp5cooJLvTm_yODoo55k4N6MChl6_6up0LisCsT4jJ_DlD"/>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-deep-brown truncate">Mithila Devi</div>
+<div class="font-caption text-caption text-warm-grey truncate">Proprietor</div>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Workspace Wrapper -->
+<div class="md:ml-64 min-h-screen flex flex-col">
+<!-- TopNavBar (Shared Component) -->
+<header class="bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-md docked full-width top-0 sticky z-30 border-b border-light-sand dark:border-outline-variant">
+<div class="flex justify-between items-center w-full px-6 py-3">
+<div class="flex items-center gap-4 flex-1">
+<button aria-label="Toggle Menu" class="md:hidden p-1.5 rounded text-deep-brown hover:bg-soft-beige" onclick="toggleSidebar()" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="font-title-md text-title-md text-deep-brown dark:text-inverse-on-surface hidden sm:inline">Owner Workspace</span>
+<div class="relative w-full max-w-xs ml-0 sm:ml-4">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-warm-grey pointer-events-none">search</span>
+<input class="w-full pl-9 pr-3 py-1.5 bg-cream-surface border border-light-sand rounded-lg font-body-md text-body-md text-deep-brown placeholder:text-warm-grey focus:outline-none focus:border-primary-container transition-colors" id="global-search" placeholder="Search order ID, customer, UTR..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<img alt="Owner Profile Avatar" class="w-8 h-8 rounded-full object-cover border border-light-sand hidden sm:block" data-alt="A close-up editorial portrait of a South Indian fashion atelier owner smiling gently, dressed in understated beige silk with delicate gold jewelry, illuminated by soft warm ivory lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbbsoaD6VGT0BBfUgqdfw9VvpZ9Uc-TCQDhYaRgvs3_NMnqZHIEW1mVk_ttEsCCVWM2S5YcxMNa714JTeg34zbkl3TYUn2EW6U5wRQRfxF_r8VPnEei_7IcSR8_LqE-5W6OialLvehFhVIoGRUalOIFjqGRod8MP72vtNzk2ZGyS91OfqaIEQ3uLJ3_U40jL4ecUsOxh6xHDMHwc9vEz4QZ5__dTNOCWHKzuZy0lN4"/>
+<button class="flex items-center gap-1.5 px-2.5 py-1.5 rounded text-on-surface-variant hover:bg-soft-beige hover:text-deep-brown transition-colors duration-150 font-label-lg text-label-lg" title="Logout" type="button">
+<span class="material-symbols-outlined">logout</span>
+<span class="hidden sm:inline">Logout</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 max-w-7xl w-full mx-auto px-6 py-6 space-y-6">
+<!-- Page Title & Financial Summary Strip -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+<div>
+<div class="font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-1">Financial Ledger &amp; Data Governance</div>
+<h1 class="font-headline-md text-headline-md text-deep-brown">Payments, Refunds &amp; Backups</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Record client installments, issue validated refunds, audit order balances, and export encrypted studio backups.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3 shrink-0">
+<div class="bg-cream-surface border border-light-sand rounded-lg px-4 py-2.5">
+<div class="font-caption text-caption text-warm-grey">Payments Received</div>
+<div class="font-title-md text-title-md text-deep-brown tabular-nums mt-0.5" id="kpi-received">₹1,48,500</div>
+</div>
+<div class="bg-cream-surface border border-light-sand rounded-lg px-4 py-2.5">
+<div class="font-caption text-caption text-warm-grey">Refunds Issued</div>
+<div class="font-title-md text-title-md text-secondary tabular-nums mt-0.5" id="kpi-refunds">₹6,500</div>
+</div>
+<div class="bg-cream-surface border border-light-sand rounded-lg px-4 py-2.5">
+<div class="font-caption text-caption text-warm-grey">Net Collected</div>
+<div class="font-title-md text-title-md text-primary tabular-nums mt-0.5" id="kpi-net">₹1,42,000</div>
+</div>
+<div class="bg-cream-surface border border-light-sand rounded-lg px-4 py-2.5">
+<div class="font-caption text-caption text-warm-grey">Pending Balance</div>
+<div class="font-title-md text-title-md text-deep-brown tabular-nums mt-0.5" id="kpi-pending">₹43,500</div>
+</div>
+</div>
+</div>
+<!-- Top Section: Record Payment / Issue Refund Form -->
+<section class="bg-cream-surface border border-light-sand rounded-lg p-6">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 mb-5 border-b border-light-sand">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-deep-brown">Record Payment / Issue Refund</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Select an active bespoke order. Amounts are validated against order totals and collected balances.</p>
+</div>
+<!-- Mode Switcher -->
+<div class="inline-flex p-1 bg-soft-beige rounded-lg border border-light-sand self-start sm:self-auto" role="tablist">
+<button class="px-4 py-1.5 rounded font-label-lg text-label-lg bg-primary-container text-cream-surface transition-all" id="tab-payment" onclick="setTransactionMode('payment')" type="button">
+              Record Payment
+            </button>
+<button class="px-4 py-1.5 rounded font-label-lg text-label-lg text-on-surface-variant hover:text-deep-brown transition-all" id="tab-refund" onclick="setTransactionMode('refund')" type="button">
+              Issue Refund
+            </button>
+</div>
+</div>
+<form class="space-y-5" id="transaction-form" onsubmit="handleTransactionSubmit(event)">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+<!-- Customer -->
+<div>
+<label class="block font-label-lg text-label-lg text-deep-brown mb-1.5" for="customer-select">Customer</label>
+<select class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown focus:outline-none focus:border-primary-container" id="customer-select" onchange="onCustomerChange()" required="">
+<option value="Ananya Rao">Ananya Rao</option>
+<option value="Meenakshi Sundaram">Meenakshi Sundaram</option>
+<option value="Kavya Krishnan">Kavya Krishnan</option>
+<option value="Priya Venkataraman">Priya Venkataraman</option>
+</select>
+</div>
+<!-- Order ID -->
+<div>
+<label class="block font-label-lg text-label-lg text-deep-brown mb-1.5" for="order-select">Order ID</label>
+<select class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown focus:outline-none focus:border-primary-container" id="order-select" onchange="onOrderChange()" required="">
+</select>
+<div class="font-caption text-caption text-warm-grey mt-1 tabular-nums" id="order-balance-hint"></div>
+</div>
+<!-- Amount -->
+<div>
+<label class="block font-label-lg text-label-lg text-deep-brown mb-1.5" for="amount-input">Amount (₹)</label>
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-warm-grey font-body-md">₹</span>
+<input class="w-full pl-7 pr-3 py-2 bg-cream-surface border border-light-sand rounded-lg font-body-md text-body-md text-deep-brown tabular-nums focus:outline-none focus:border-primary-container" id="amount-input" min="1" oninput="validateAmount()" placeholder="0" required="" step="1" type="number"/>
+</div>
+<div class="font-caption text-caption mt-1 hidden" id="amount-validation-msg"></div>
+</div>
+<!-- Date -->
+<div>
+<label class="block font-label-lg text-label-lg text-deep-brown mb-1.5" for="date-input">Date</label>
+<input class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown focus:outline-none focus:border-primary-container" id="date-input" required="" type="date"/>
+</div>
+<!-- Payment Method -->
+<div>
+<label class="block font-label-lg text-label-lg text-deep-brown mb-1.5" for="method-select">Payment Method</label>
+<select class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown focus:outline-none focus:border-primary-container" id="method-select" required="">
+<option value="UPI">UPI</option>
+<option value="Cash">Cash</option>
+<option value="Card">Card</option>
+<option value="Bank Transfer">Bank Transfer</option>
+</select>
+</div>
+<!-- Reference / Notes -->
+<div>
+<label class="block font-label-lg text-label-lg text-deep-brown mb-1.5" for="notes-input">Reference / Notes</label>
+<input class="w-full bg-cream-surface border border-light-sand rounded-lg px-3 py-2 font-body-md text-body-md text-deep-brown placeholder:text-warm-grey focus:outline-none focus:border-primary-container" id="notes-input" placeholder="e.g., UPI Ref #402918 or Advance for Maggam work" type="text"/>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
+<div class="font-body-md text-body-md text-primary hidden" id="form-feedback"></div>
+<div class="flex items-center gap-3 sm:ml-auto">
+<button class="px-4 py-2 bg-cream-surface border border-light-sand rounded-lg font-label-lg text-label-lg text-deep-brown hover:bg-soft-beige transition-colors" onclick="resetForm()" type="button">
+                Clear
+              </button>
+<button class="px-5 py-2 bg-primary-container text-cream-surface rounded-lg font-label-lg text-label-lg hover:bg-primary transition-colors flex items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed" id="submit-btn" type="submit">
+<span class="material-symbols-outlined">check_circle</span>
+<span id="submit-btn-label">Record Payment</span>
+</button>
+</div>
+</div>
+</form>
+</section>
+<!-- Middle Section: Auditable Transaction History Table -->
+<section class="bg-cream-surface border border-light-sand rounded-lg overflow-hidden">
+<div class="p-6 pb-4 border-b border-light-sand flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-deep-brown">Auditable Transaction History</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Immutable ledger showing order totals, payments received, refunds issued, and remaining balances.</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="filter-pill px-3 py-1 rounded-lg font-label-sm text-label-sm bg-primary-container text-cream-surface" data-filter="all" onclick="filterTable('all')" type="button">All</button>
+<button class="filter-pill px-3 py-1 rounded-lg font-label-sm text-label-sm bg-soft-beige text-deep-brown hover:bg-light-sand" data-filter="Payment" onclick="filterTable('Payment')" type="button">Payments</button>
+<button class="filter-pill px-3 py-1 rounded-lg font-label-sm text-label-sm bg-soft-beige text-deep-brown hover:bg-light-sand" data-filter="Refund" onclick="filterTable('Refund')" type="button">Refunds</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-soft-beige/60 border-b border-light-sand font-label-sm text-label-sm text-on-surface-variant">
+<th class="py-3 px-4">Date &amp; Reference</th>
+<th class="py-3 px-4">Customer &amp; Order ID</th>
+<th class="py-3 px-4">Type &amp; Method</th>
+<th class="py-3 px-4 text-right">Order Total</th>
+<th class="py-3 px-4 text-right">Payments Received</th>
+<th class="py-3 px-4 text-right">Refunds Issued</th>
+<th class="py-3 px-4 text-right">Remaining Balance</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-light-sand font-body-md text-body-md" id="ledger-tbody">
+<!-- Populated by JS -->
+</tbody>
+</table>
+</div>
+</section>
+<!-- Bottom Card: Data Backups & Exports Panel (/admin/backups) -->
+<section class="bg-cream-surface border border-light-sand rounded-lg p-6" id="backups-panel">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+<div class="space-y-2 max-w-2xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">backup</span>
+<h2 class="font-headline-sm text-headline-sm text-deep-brown">Data Backups &amp; Exports</h2>
+<span class="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">Encrypted</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Last Successful Backup: <strong class="text-deep-brown font-medium" id="last-backup-time">Today, 09:42 AM IST</strong> (Automated Daily Snapshot)
+            </p>
+<div class="flex items-start gap-2 pt-1 text-warm-grey font-caption text-caption">
+<span class="material-symbols-outlined text-warm-grey" style="font-size: 16px;">lock</span>
+<span>Security Note: All exported CSV and JSON archives contain sensitive customer measurements and financial records. Store downloaded files in encrypted studio storage and never share over unverified channels.</span>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+<button class="px-4 py-2.5 bg-cream-surface border border-light-sand rounded-lg font-label-lg text-label-lg text-deep-brown hover:bg-soft-beige transition-colors flex items-center justify-center gap-2" onclick="triggerExport('Customers CSV')" type="button">
+<span class="material-symbols-outlined">download</span>
+<span>Export Customers CSV</span>
+</button>
+<button class="px-4 py-2.5 bg-primary-container text-cream-surface rounded-lg font-label-lg text-label-lg hover:bg-primary transition-colors flex items-center justify-center gap-2" onclick="triggerExport('Orders &amp; Financial JSON')" type="button">
+<span class="material-symbols-outlined">data_object</span>
+<span>Export Orders &amp; Financial JSON</span>
+</button>
+</div>
+</div>
+<div class="hidden mt-4 px-4 py-2.5 rounded-lg bg-soft-beige border border-light-sand font-body-md text-body-md text-deep-brown flex items-center gap-2" id="export-toast">
+<span class="material-symbols-outlined text-primary">verified</span>
+<span id="export-toast-text"></span>
+</div>
+</section>
+</main>
+</div>
+<script>
+    const ordersData = {
+      "Ananya Rao": [
+        { id: "MD-2025-104", item: "Bridal Maggam Blouse", total: 45000, received: 30000, refunded: 0 },
+        { id: "MD-2025-118", item: "Kanjeevaram Saree Fall & Pico", total: 8500, received: 8500, refunded: 0 }
+      ],
+      "Meenakshi Sundaram": [
+        { id: "MD-2025-109", item: "Pattu Pavadai Set", total: 22000, received: 15000, refunded: 2000 }
+      ],
+      "Kavya Krishnan": [
+        { id: "MD-2025-112", item: "Zardosi Reception Lehenga", total: 68000, received: 50000, refunded: 0 }
+      ],
+      "Priya Venkataraman": [
+        { id: "MD-2025-115", item: "Custom Silk Kurta & Dupatta", total: 42000, received: 45000, refunded: 4500 }
+      ]
+    };
+
+    const transactions = [
+      {
+        date: "2025-02-24",
+        ref: "UPI-40928174",
+        customer: "Ananya Rao",
+        orderId: "MD-2025-104",
+        type: "Payment",
+        method: "UPI",
+        notes: "2nd installment for Maggam work",
+        orderTotal: 45000,
+        received: 30000,
+        refunded: 0
+      },
+      {
+        date: "2025-02-22",
+        ref: "NEFT-882104",
+        customer: "Kavya Krishnan",
+        orderId: "MD-2025-112",
+        type: "Payment",
+        method: "Bank Transfer",
+        notes: "Bridal advance",
+        orderTotal: 68000,
+        received: 50000,
+        refunded: 0
+      },
+      {
+        date: "2025-02-20",
+        ref: "REF-10294",
+        customer: "Meenakshi Sundaram",
+        orderId: "MD-2025-109",
+        type: "Refund",
+        method: "UPI",
+        notes: "Fabric alteration adjustment",
+        orderTotal: 22000,
+        received: 15000,
+        refunded: 2000
+      },
+      {
+        date: "2025-02-18",
+        ref: "CARD-55192",
+        customer: "Priya Venkataraman",
+        orderId: "MD-2025-115",
+        type: "Refund",
+        method: "Card",
+        notes: "Excess deposit returned",
+        orderTotal: 42000,
+        received: 45000,
+        refunded: 4500
+      }
+    ];
+
+    let currentMode = "payment";
+    let currentFilter = "all";
+
+    function toggleSidebar() {
+      const sidebar = document.getElementById("sidebar");
+      const backdrop = document.getElementById("sidebar-backdrop");
+      sidebar.classList.toggle("-translate-x-full");
+      backdrop.classList.toggle("hidden");
+    }
+
+    function formatINR(num) {
+      return "₹" + Number(num).toLocaleString("en-IN");
+    }
+
+    function setTransactionMode(mode) {
+      currentMode = mode;
+      const tabPay = document.getElementById("tab-payment");
+      const tabRef = document.getElementById("tab-refund");
+      const submitBtn = document.getElementById("submit-btn");
+      const submitLabel = document.getElementById("submit-btn-label");
+
+      if (mode === "payment") {
+        tabPay.className = "px-4 py-1.5 rounded font-label-lg text-label-lg bg-primary-container text-cream-surface transition-all";
+        tabRef.className = "px-4 py-1.5 rounded font-label-lg text-label-lg text-on-surface-variant hover:text-deep-brown transition-all";
+        submitBtn.className = "px-5 py-2 bg-primary-container text-cream-surface rounded-lg font-label-lg text-label-lg hover:bg-primary transition-colors flex items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed";
+        submitLabel.textContent = "Record Payment";
+      } else {
+        tabRef.className = "px-4 py-1.5 rounded font-label-lg text-label-lg bg-secondary text-on-secondary transition-all";
+        tabPay.className = "px-4 py-1.5 rounded font-label-lg text-label-lg text-on-surface-variant hover:text-deep-brown transition-all";
+        submitBtn.className = "px-5 py-2 bg-secondary text-on-secondary rounded-lg font-label-lg text-label-lg hover:opacity-90 transition-colors flex items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed";
+        submitLabel.textContent = "Issue Refund";
+      }
+      validateAmount();
+    }
+
+    function onCustomerChange() {
+      const customer = document.getElementById("customer-select").value;
+      const orderSelect = document.getElementById("order-select");
+      const orders = ordersData[customer] || [];
+      orderSelect.innerHTML = orders.map(o => `<option value="${o.id}">${o.id} — ${o.item}</option>`).join("");
+      onOrderChange();
+    }
+
+    function getSelectedOrder() {
+      const customer = document.getElementById("customer-select").value;
+      const orderId = document.getElementById("order-select").value;
+      return (ordersData[customer] || []).find(o => o.id === orderId);
+    }
+
+    function onOrderChange() {
+      const order = getSelectedOrder();
+      const hint = document.getElementById("order-balance-hint");
+      if (!order) {
+        hint.textContent = "";
+        return;
+      }
+      const netPaid = order.received - order.refunded;
+      const remaining = Math.max(0, order.total - netPaid);
+      hint.textContent = `Order Total: ${formatINR(order.total)} • Net Paid: ${formatINR(netPaid)} • Remaining: ${formatINR(remaining)}`;
+      validateAmount();
+    }
+
+    function validateAmount() {
+      const order = getSelectedOrder();
+      const amountInput = document.getElementById("amount-input");
+      const msg = document.getElementById("amount-validation-msg");
+      const submitBtn = document.getElementById("submit-btn");
+      const val = Number(amountInput.value);
+
+      if (!order || !amountInput.value) {
+        msg.classList.add("hidden");
+        submitBtn.disabled = false;
+        return true;
+      }
+
+      const netPaid = order.received - order.refunded;
+      const remaining = Math.max(0, order.total - netPaid);
+
+      if (currentMode === "payment" && val > remaining) {
+        msg.textContent = `Amount exceeds remaining balance (${formatINR(remaining)}).`;
+        msg.className = "font-caption text-caption mt-1 text-error";
+        submitBtn.disabled = true;
+        return false;
+      }
+
+      if (currentMode === "refund" && val > netPaid) {
+        msg.textContent = `Refund exceeds net payments received (${formatINR(netPaid)}).`;
+        msg.className = "font-caption text-caption mt-1 text-error";
+        submitBtn.disabled = true;
+        return false;
+      }
+
+      msg.classList.add("hidden");
+      submitBtn.disabled = false;
+      return true;
+    }
+
+    function handleTransactionSubmit(e) {
+      e.preventDefault();
+      if (!validateAmount()) return;
+
+      const customer = document.getElementById("customer-select").value;
+      const order = getSelectedOrder();
+      const amount = Number(document.getElementById("amount-input").value);
+      const date = document.getElementById("date-input").value;
+      const method = document.getElementById("method-select").value;
+      const notes = document.getElementById("notes-input").value || (currentMode === "payment" ? "Order installment" : "Client refund");
+
+      if (currentMode === "payment") {
+        order.received += amount;
+      } else {
+        order.refunded += amount;
+      }
+
+      transactions.unshift({
+        date: date,
+        ref: (currentMode === "payment" ? "TXN-" : "REF-") + Math.floor(10000 + Math.random() * 90000),
+        customer: customer,
+        orderId: order.id,
+        type: currentMode === "payment" ? "Payment" : "Refund",
+        method: method,
+        notes: notes,
+        orderTotal: order.total,
+        received: order.received,
+        refunded: order.refunded
+      });
+
+      renderTable();
+      onOrderChange();
+      document.getElementById("amount-input").value = "";
+      document.getElementById("notes-input").value = "";
+
+      const feedback = document.getElementById("form-feedback");
+      feedback.textContent = `${currentMode === "payment" ? "Payment" : "Refund"} of ${formatINR(amount)} recorded for ${order.id}.`;
+      feedback.classList.remove("hidden");
+      setTimeout(() => feedback.classList.add("hidden"), 4000);
+    }
+
+    function resetForm() {
+      document.getElementById("amount-input").value = "";
+      document.getElementById("notes-input").value = "";
+      validateAmount();
+    }
+
+    function filterTable(type) {
+      currentFilter = type;
+      document.querySelectorAll(".filter-pill").forEach(btn => {
+        if (btn.dataset.filter === type) {
+          btn.className = "filter-pill px-3 py-1 rounded-lg font-label-sm text-label-sm bg-primary-container text-cream-surface";
+        } else {
+          btn.className = "filter-pill px-3 py-1 rounded-lg font-label-sm text-label-sm bg-soft-beige text-deep-brown hover:bg-light-sand";
+        }
+      });
+      renderTable();
+    }
+
+    function renderTable() {
+      const tbody = document.getElementById("ledger-tbody");
+      const rows = transactions.filter(t => currentFilter === "all" || t.type === currentFilter);
+
+      tbody.innerHTML = rows.map(t => {
+        const remaining = Math.max(0, t.orderTotal - (t.received - t.refunded));
+        const badgeClass = t.type === "Payment"
+          ? "bg-primary-fixed text-on-primary-fixed"
+          : "bg-secondary-fixed text-on-secondary-fixed";
+        return `
+          <tr class="hover:bg-soft-beige/40 transition-colors">
+            <td class="py-3.5 px-4">
+              <div class="text-deep-brown font-medium tabular-nums">${t.date}</div>
+              <div class="font-caption text-caption text-warm-grey">${t.ref}</div>
+            </td>
+            <td class="py-3.5 px-4">
+              <div class="text-deep-brown font-medium">${t.customer}</div>
+              <div class="font-caption text-caption text-warm-grey">${t.orderId} • ${t.notes}</div>
+            </td>
+            <td class="py-3.5 px-4">
+              <span class="inline-block px-2 py-0.5 rounded font-label-sm text-label-sm ${badgeClass}">${t.type}</span>
+              <span class="ml-1.5 font-caption text-caption text-on-surface-variant">${t.method}</span>
+            </td>
+            <td class="py-3.5 px-4 text-right tabular-nums text-deep-brown">${formatINR(t.orderTotal)}</td>
+            <td class="py-3.5 px-4 text-right tabular-nums text-primary font-medium">${formatINR(t.received)}</td>
+            <td class="py-3.5 px-4 text-right tabular-nums text-secondary">${formatINR(t.refunded)}</td>
+            <td class="py-3.5 px-4 text-right tabular-nums font-semibold text-deep-brown">${formatINR(remaining)}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function triggerExport(label) {
+      const toast = document.getElementById("export-toast");
+      const text = document.getElementById("export-toast-text");
+      text.textContent = `Prepared ${label} archive. Download initiated securely.`;
+      toast.classList.remove("hidden");
+      setTimeout(() => toast.classList.add("hidden"), 4000);
+    }
+
+    // Initialize
+    document.getElementById("date-input").valueAsDate = new Date();
+    onCustomerChange();
+    renderTable();
+  </script>
+</body></html>

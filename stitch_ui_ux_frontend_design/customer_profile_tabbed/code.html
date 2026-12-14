@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Customer Profile — MD-CUST-1042 | Mithila Designers</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "surface-container-lowest": "#ffffff",
+          "cream-surface": "#FFFEFB",
+          "on-error": "#ffffff",
+          "tertiary-fixed-dim": "#dec48c",
+          "secondary-fixed-dim": "#ffb77b",
+          "on-secondary-container": "#703c00",
+          "on-primary-fixed": "#281808",
+          "error-container": "#ffdad6",
+          "tertiary-container": "#5a481c",
+          "light-sand": "#E5D9C8",
+          "on-tertiary-fixed": "#251a00",
+          "secondary": "#8f4e00",
+          "on-error-container": "#93000a",
+          "surface-variant": "#e5e2dc",
+          "on-primary-fixed-variant": "#57432f",
+          "surface": "#fcf9f3",
+          "surface-container-highest": "#e5e2dc",
+          "inverse-on-surface": "#f3f0ea",
+          "on-tertiary-fixed-variant": "#564419",
+          "on-tertiary-container": "#d1b781",
+          "on-surface": "#1c1c18",
+          "on-background": "#1c1c18",
+          "on-tertiary": "#ffffff",
+          "surface-container": "#f0eee8",
+          "surface-tint": "#715a45",
+          "tertiary-fixed": "#fbe0a6",
+          "tertiary": "#413207",
+          "on-secondary-fixed": "#2e1500",
+          "on-secondary": "#ffffff",
+          "on-surface-variant": "#4e453e",
+          "secondary-fixed": "#ffdcc2",
+          "error": "#ba1a1a",
+          "soft-beige": "#EFE6D8",
+          "surface-dim": "#dcdad4",
+          "primary": "#42301d",
+          "on-primary": "#ffffff",
+          "surface-bright": "#fcf9f3",
+          "surface-container-low": "#f6f3ed",
+          "warm-grey": "#81766B",
+          "inverse-surface": "#31312d",
+          "on-secondary-fixed-variant": "#6d3a00",
+          "on-primary-container": "#d2b59b",
+          "primary-fixed": "#fcddc2",
+          "outline": "#80756c",
+          "inverse-primary": "#dfc1a7",
+          "primary-container": "#5b4632",
+          "surface-container-high": "#ebe8e2",
+          "outline-variant": "#d2c4ba",
+          "background": "#fcf9f3",
+          "deep-brown": "#33271F",
+          "secondary-container": "#fda554",
+          "primary-fixed-dim": "#dfc1a7"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.125rem",
+          "lg": "0.25rem",
+          "xl": "0.5rem",
+          "full": "0.75rem"
+        },
+        "spacing": {
+          "space-sm": "0.5rem",
+          "gutter": "1.5rem",
+          "margin": "1.5rem",
+          "space-md": "1rem",
+          "space-xl": "2.5rem",
+          "space-xs": "0.25rem",
+          "space-lg": "1.5rem"
+        },
+        "fontFamily": {
+          "headline-lg-mobile": [
+            "EB Garamond"
+          ],
+          "display-lg-mobile": [
+            "EB Garamond"
+          ],
+          "display-lg": [
+            "EB Garamond"
+          ],
+          "headline-sm": [
+            "EB Garamond"
+          ],
+          "title-md": [
+            "Inter"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "headline-md": [
+            "EB Garamond"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "caption": [
+            "Inter"
+          ],
+          "label-lg": [
+            "Inter"
+          ],
+          "headline-lg": [
+            "EB Garamond"
+          ]
+        },
+        "fontSize": {
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "34px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "display-lg-mobile": [
+            "36px",
+            {
+              "lineHeight": "42px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "500"
+            }
+          ],
+          "display-lg": [
+            "56px",
+            {
+              "lineHeight": "64px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-sm": [
+            "22px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "600"
+            }
+          ],
+          "title-md": [
+            "18px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-md": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "body-md": [
+            "14px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "400"
+            }
+          ],
+          "caption": [
+            "11px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "400"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-lg": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "500"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+      font-size: 20px;
+      line-height: 1;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Left Sidebar (SideNavBar) -->
+<aside class="fixed left-0 top-0 h-screen w-64 z-40 bg-cream-surface dark:bg-inverse-surface border-r border-light-sand dark:border-outline-variant hidden lg:block">
+<div class="flex flex-col justify-between h-full py-6 px-4">
+<div>
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2 pb-6 mb-4 border-b border-light-sand">
+<div class="w-9 h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="font-headline-sm text-headline-sm">M</span>
+</div>
+<div class="min-w-0">
+<div class="font-headline-sm text-headline-sm text-deep-brown dark:text-inverse-on-surface truncate">Mithila Designers</div>
+<div class="font-caption text-caption text-warm-grey">Owner Dashboard</div>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Dashboard Sidebar" class="space-y-1">
+<a class="flex items-center gap-3 py-2 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Overview</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 py-2 pr-3 font-label-lg text-label-lg text-primary dark:text-inverse-primary font-semibold border-l-2 border-primary dark:border-inverse-primary pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">group</span>
+<span>Customers</span>
+</a>
+<a class="flex items-center gap-3 py-2 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#">
+<span class="material-symbols-outlined">search</span>
+<span>Search</span>
+</a>
+<a class="flex items-center gap-3 py-2 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span>Orders</span>
+</a>
+<a class="flex items-center gap-3 py-2 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#">
+<span class="material-symbols-outlined">straighten</span>
+<span>Measurements</span>
+</a>
+<a class="flex items-center gap-3 py-2 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span>Payments</span>
+</a>
+<a class="flex items-center gap-3 py-2 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#">
+<span class="material-symbols-outlined">currency_exchange</span>
+<span>Refunds</span>
+</a>
+<a class="flex items-center gap-3 py-2 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#">
+<span class="material-symbols-outlined">history</span>
+<span>History</span>
+</a>
+<a class="flex items-center gap-3 py-2 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#">
+<span class="material-symbols-outlined">backup</span>
+<span>Backups</span>
+</a>
+<a class="flex items-center gap-3 py-2 pr-3 font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant pl-3 hover:bg-soft-beige dark:hover:bg-surface-container-highest hover:text-deep-brown dark:hover:text-inverse-on-surface rounded transition-colors duration-150" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+</div>
+<!-- Bottom Owner Card -->
+<div class="pt-4 border-t border-light-sand">
+<div class="flex items-center gap-3 px-2 py-2 rounded-lg bg-surface-container-low">
+<img alt="Mithila Designers Owner Avatar" class="w-9 h-9 rounded-full object-cover border border-light-sand shrink-0" data-alt="A warm, editorial portrait of a South Indian boutique owner in her late thirties wearing a crisp handloom cotton saree in warm ivory and muted gold tones, soft natural studio lighting, serene confident expression, clean cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSctn1SAyGD0UiNGOuGH5OSoYe7HgLtilEgWwdv3MVK6mAj03CX1YhUsY0HV4L33UxoI49N0JQSdswwCzj9FlnroB6NgOsarz8Z2BpfBNKdxZbvcCtxM-Mcmbc5ezjKS8RIHQNuzzATqEKwULok0yQpBMtI-tMUe31EibAVjTeMaHhY6X6EiOTXAKFTnQa-QLHPHTR7IRKfLri6BZiFtdJuRrejrBq5XNCZhL0MEzv"/>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-deep-brown truncate">Mithila Rao</div>
+<div class="font-caption text-caption text-warm-grey truncate">Boutique Owner</div>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Workspace Wrapper -->
+<div class="lg:pl-64 min-h-screen flex flex-col">
+<!-- TopNavBar (dashboard_header) -->
+<header class="docked full-width top-0 sticky z-30 bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-md border-b border-light-sand dark:border-outline-variant">
+<div class="flex justify-between items-center w-full px-6 py-3 gap-4">
+<div class="flex items-center gap-4 flex-1 min-w-0">
+<span class="font-title-md text-title-md text-deep-brown dark:text-inverse-on-surface hidden sm:inline-block shrink-0">Owner Workspace</span>
+<!-- Search Bar on Left -->
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-warm-grey pointer-events-none">search</span>
+<input class="w-full pl-10 pr-4 py-1.5 bg-cream-surface border border-light-sand rounded-lg font-body-md text-body-md text-deep-brown placeholder:text-warm-grey focus:outline-none focus:border-primary-container focus:ring-0" placeholder="Search customers, order IDs, or phone..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<img alt="Owner Profile Avatar" class="w-8 h-8 rounded-full object-cover border border-light-sand" data-alt="A warm, editorial portrait of a South Indian boutique owner in her late thirties wearing a crisp handloom cotton saree in warm ivory and muted gold tones, soft natural studio lighting, serene confident expression, clean cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBehdbFJSu8H1f9JtOnGxSIbN5mTQZFXJLpuH5oycOvsQIa62q6jaIwRl1KR6_0pXJ2ici3Zlk-8qGQU9-JeM1kAFDFpH7UOz2wyEOPyLyOthjzB_fxcEr2WSLZa0i743rTY4CrAOaz4YVO4DvP3bu9AIpEHOxc6kKFDufhPXN2F_lWTEKIJjjx4PXopTOeQKF_mDOOU1SlPgS2Fwms8Hht0McBNqvimXUaLkrhAszH"/>
+<button class="p-2 text-on-surface-variant hover:bg-soft-beige rounded transition-colors duration-150 active:scale-95" title="Logout" type="button">
+<span class="material-symbols-outlined">logout</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-6 py-6 space-y-6">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label-sm text-label-sm text-warm-grey">
+<a class="hover:text-primary transition-colors" href="#">Customers</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-deep-brown font-medium">MD-CUST-1042</span>
+</nav>
+<!-- Customer Header Card -->
+<section class="bg-cream-surface border border-light-sand rounded-lg p-6">
+<div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6">
+<!-- Left: Identity & Contact Details -->
+<div class="space-y-4 flex-1">
+<div class="flex flex-wrap items-center gap-3">
+<h1 class="font-headline-md text-headline-md text-deep-brown">Meenakshi Sundaram</h1>
+<span class="px-2.5 py-0.5 rounded-lg bg-soft-beige border border-light-sand font-label-sm text-label-sm text-deep-brown tabular-nums">MD-CUST-1042</span>
+<span class="px-2.5 py-0.5 rounded-lg bg-tertiary-fixed font-label-sm text-label-sm text-on-tertiary-fixed">Bridal &amp; Regular Client</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-6 gap-y-3 pt-1">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-warm-grey mt-0.5">call</span>
+<div>
+<div class="font-label-sm text-label-sm text-warm-grey">Phone</div>
+<div class="font-body-md text-body-md text-deep-brown tabular-nums">+91 98401 42819</div>
+</div>
+</div>
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-warm-grey mt-0.5">phone_in_talk</span>
+<div>
+<div class="font-label-sm text-label-sm text-warm-grey">Alternative Phone</div>
+<div class="font-body-md text-body-md text-deep-brown tabular-nums">+91 94442 19034</div>
+</div>
+</div>
+<div class="flex items-start gap-2.5 sm:col-span-2 xl:col-span-1">
+<span class="material-symbols-outlined text-warm-grey mt-0.5">location_on</span>
+<div>
+<div class="font-label-sm text-label-sm text-warm-grey">Address</div>
+<div class="font-body-md text-body-md text-deep-brown">14, Luz Church Road, Mylapore, Chennai 600004</div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-6 pt-2 border-t border-light-sand font-label-sm text-label-sm text-warm-grey">
+<span>Created Date: <strong class="text-deep-brown font-medium">12 Jan 2024</strong></span>
+<span>Last Updated: <strong class="text-deep-brown font-medium">18 Feb 2025</strong></span>
+</div>
+</div>
+<!-- Right: Quick Actions -->
+<div class="flex flex-wrap items-center gap-2.5 shrink-0">
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 bg-cream-surface border border-light-sand rounded-lg font-label-lg text-label-lg text-deep-brown hover:bg-soft-beige transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+<span>Edit Customer</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3.5 py-2 bg-cream-surface border border-light-sand rounded-lg font-label-lg text-label-lg text-deep-brown hover:bg-soft-beige transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+<span>Record Payment</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-4 py-2 bg-primary-container text-cream-surface rounded-lg font-label-lg text-label-lg hover:bg-primary transition-colors" type="button">
+<span>+ Create Order</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Tabs Navigation -->
+<div class="border-b border-light-sand">
+<nav aria-label="Customer Profile Tabs" class="flex items-center gap-6 overflow-x-auto">
+<a class="py-3 font-label-lg text-label-lg text-on-surface-variant hover:text-deep-brown whitespace-nowrap transition-colors" href="#">Overview</a>
+<a aria-current="page" class="py-3 font-label-lg text-label-lg text-primary font-semibold border-b-2 border-primary whitespace-nowrap" href="#">Orders</a>
+<a class="py-3 font-label-lg text-label-lg text-on-surface-variant hover:text-deep-brown whitespace-nowrap transition-colors" href="#">Measurements</a>
+<a class="py-3 font-label-lg text-label-lg text-on-surface-variant hover:text-deep-brown whitespace-nowrap transition-colors" href="#">Payments</a>
+<a class="py-3 font-label-lg text-label-lg text-on-surface-variant hover:text-deep-brown whitespace-nowrap transition-colors" href="#">Refunds</a>
+<a class="py-3 font-label-lg text-label-lg text-on-surface-variant hover:text-deep-brown whitespace-nowrap transition-colors" href="#">Notes / History</a>
+</nav>
+</div>
+<!-- Active Tab Content: Orders & Financial Summary -->
+<div class="space-y-6">
+<!-- Financial Summary Strip -->
+<section aria-label="Financial Summary" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="bg-cream-surface border border-light-sand rounded-lg p-4">
+<div class="font-label-sm text-label-sm text-warm-grey">Order Total</div>
+<div class="mt-1 font-headline-sm text-headline-sm text-deep-brown tabular-nums">₹1,48,500</div>
+<div class="mt-1 font-caption text-caption text-warm-grey">Across 5 bespoke orders</div>
+</div>
+<div class="bg-cream-surface border border-light-sand rounded-lg p-4">
+<div class="font-label-sm text-label-sm text-warm-grey">Payments Received</div>
+<div class="mt-1 font-headline-sm text-headline-sm text-deep-brown tabular-nums">₹1,22,000</div>
+<div class="mt-1 font-caption text-caption text-warm-grey">UPI, Cash &amp; Bank Transfer</div>
+</div>
+<div class="bg-cream-surface border border-light-sand rounded-lg p-4">
+<div class="font-label-sm text-label-sm text-warm-grey">Refunds Issued</div>
+<div class="mt-1 font-headline-sm text-headline-sm text-deep-brown tabular-nums">₹4,500</div>
+<div class="mt-1 font-caption text-caption text-warm-grey">1 cancelled fabric add-on</div>
+</div>
+<div class="bg-soft-beige border border-light-sand rounded-lg p-4">
+<div class="font-label-sm text-label-sm text-on-secondary-fixed-variant">Current Outstanding Balance</div>
+<div class="mt-1 font-headline-sm text-headline-sm text-secondary tabular-nums">₹31,000</div>
+<div class="mt-1 font-caption text-caption text-on-surface-variant">Due on active bridal order</div>
+</div>
+</section>
+<!-- Historical Measurements Preview Note -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-surface-container-low border border-light-sand rounded-lg px-4 py-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container">straighten</span>
+<p class="font-body-md text-body-md text-deep-brown">
+              Measurements are preserved per order and never overwritten.
+            </p>
+</div>
+<a class="font-label-lg text-label-lg text-primary hover:text-secondary whitespace-nowrap transition-colors" href="#">
+            View Measurement History →
+          </a>
+</div>
+<!-- Historical Orders Table -->
+<section class="bg-cream-surface border border-light-sand rounded-lg overflow-hidden">
+<div class="px-6 py-4 border-b border-light-sand flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div>
+<h2 class="font-title-md text-title-md text-deep-brown">Historical Orders</h2>
+<p class="font-caption text-caption text-warm-grey">All current and past tailoring orders for Meenakshi Sundaram</p>
+</div>
+<span class="font-label-sm text-label-sm text-warm-grey">Showing 5 orders</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-light-sand font-label-sm text-label-sm text-warm-grey">
+<th class="py-3 px-6 font-medium">Order ID</th>
+<th class="py-3 px-4 font-medium">Garment</th>
+<th class="py-3 px-4 font-medium">Order Date</th>
+<th class="py-3 px-4 font-medium">Delivery Date</th>
+<th class="py-3 px-4 font-medium">Status</th>
+<th class="py-3 px-4 font-medium text-right">Total</th>
+<th class="py-3 px-4 font-medium text-right">Paid</th>
+<th class="py-3 px-6 font-medium text-right">Balance</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-light-sand font-body-md text-body-md">
+<tr class="hover:bg-soft-beige/60 transition-colors">
+<td class="py-3.5 px-6 font-medium text-primary tabular-nums">
+<a class="hover:underline" href="#">MD-ORD-2508</a>
+</td>
+<td class="py-3.5 px-4 text-deep-brown">Bridal Maggam Work Blouse (Kanjeevaram)</td>
+<td class="py-3.5 px-4 text-on-surface-variant tabular-nums">12 Feb 2025</td>
+<td class="py-3.5 px-4 text-on-surface-variant tabular-nums">04 Mar 2025</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">In Stitching</span>
+</td>
+<td class="py-3.5 px-4 text-right text-deep-brown tabular-nums">₹48,000</td>
+<td class="py-3.5 px-4 text-right text-deep-brown tabular-nums">₹20,000</td>
+<td class="py-3.5 px-6 text-right font-medium text-secondary tabular-nums">₹28,000</td>
+</tr>
+<tr class="hover:bg-soft-beige/60 transition-colors">
+<td class="py-3.5 px-6 font-medium text-primary tabular-nums">
+<a class="hover:underline" href="#">MD-ORD-2491</a>
+</td>
+<td class="py-3.5 px-4 text-deep-brown">Zardosi Silk Lehenga &amp; Dupatta</td>
+<td class="py-3.5 px-4 text-on-surface-variant tabular-nums">28 Jan 2025</td>
+<td class="py-3.5 px-4 text-on-surface-variant tabular-nums">22 Feb 2025</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">Ready for Trial</span>
+</td>
+<td class="py-3.5 px-4 text-right text-deep-brown tabular-nums">₹56,000</td>
+<td class="py-3.5 px-4 text-right text-deep-brown tabular-nums">₹53,000</td>
+<td class="py-3.5 px-6 text-right font-medium text-secondary tabular-nums">₹3,000</td>
+</tr>
+<tr class="hover:bg-soft-beige/60 transition-colors">
+<td class="py-3.5 px-6 font-medium text-primary tabular-nums">
+<a class="hover:underline" href="#">MD-ORD-2412</a>
+</td>
+<td class="py-3.5 px-4 text-deep-brown">Pattu Pavadai Set (Custom Zari Border)</td>
+<td class="py-3.5 px-4 text-on-surface-variant tabular-nums">14 Nov 2024</td>
+<td class="py-3.5 px-4 text-on-surface-variant tabular-nums">01 Dec 2024</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-soft-beige text-deep-brown font-label-sm text-label-sm">Delivered</span>
+</td>
+<td class="py-3.5 px-4 text-right text-deep-brown tabular-nums">₹18,500</td>
+<td class="py-3.5 px-4 text-right text-deep-brown tabular-nums">₹18,500</td>
+<td class="py-3.5 px-6 text-right text-warm-grey tabular-nums">₹0</td>
+</tr>
+<tr class="hover:bg-soft-beige/60 transition-colors">
+<td class="py-3.5 px-6 font-medium text-primary tabular-nums">
+<a class="hover:underline" href="#">MD-ORD-2365</a>
+</td>
+<td class="py-3.5 px-4 text-deep-brown">Kasavu Saree Blouse &amp; Hand-knotted Tassels</td>
+<td class="py-3.5 px-4 text-on-surface-variant tabular-nums">03 Aug 2024</td>
+<td class="py-3.5 px-4 text-on-surface-variant tabular-nums">19 Aug 2024</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-soft-beige text-deep-brown font-label-sm text-label-sm">Delivered</span>
+</td>
+<td class="py-3.5 px-4 text-right text-deep-brown tabular-nums">₹9,500</td>
+<td class="py-3.5 px-4 text-right text-deep-brown tabular-nums">₹9,500</td>
+<td class="py-3.5 px-6 text-right text-warm-grey tabular-nums">₹0</td>
+</tr>
+<tr class="hover:bg-soft-beige/60 transition-colors">
+<td class="py-3.5 px-6 font-medium text-primary tabular-nums">
+<a class="hover:underline" href="#">MD-ORD-2290</a>
+</td>
+<td class="py-3.5 px-4 text-deep-brown">Handloom Silk Anarkali Suit</td>
+<td class="py-3.5 px-4 text-on-surface-variant tabular-nums">12 Jan 2024</td>
+<td class="py-3.5 px-4 text-on-surface-variant tabular-nums">29 Jan 2024</td>
+<td class="py-3.5 px-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-soft-beige text-deep-brown font-label-sm text-label-sm">Delivered</span>
+</td>
+<td class="py-3.5 px-4 text-right text-deep-brown tabular-nums">₹16,500</td>
+<td class="py-3.5 px-4 text-right text-deep-brown tabular-nums">₹16,500</td>
+<td class="py-3.5 px-6 text-right text-warm-grey tabular-nums">₹0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>
